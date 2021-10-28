@@ -40,7 +40,9 @@ In Argentina, as well as across Latin America where a large share of the adult p
 
 <img src="https://render.githubusercontent.com/render/math?math=U_{1i}^\ast=\beta_1^\prime X_{1i}+\mu_{1i}, {attends}_i=1\ if\ U_{1i}^\ast>0, 0 otherwise,">
 
+
 <img src="https://render.githubusercontent.com/render/math?math=U_{2i}^\ast={\beta_2^\prime X}_{2i}^ +\mu_{2i}, {works}_i=1\ if\ U_{2i}^\ast>0, 0 otherwise,">
+
 
 <img src="https://render.githubusercontent.com/render/math?math=E\left(\mu_1\right)=E\left(\mu_2\right)=0, {V(\mu}_1)=V\left(\mu_2\right)=1, Cov(\mu_1,\mu_2)=\rho, \mu_1,\mu_2\ ~\ N\left(0,0,1,1,\rho\right)">
 
