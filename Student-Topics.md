@@ -1,5 +1,5 @@
 
-- See [Projects from a previous year](https://github.com/jhconning/DevII-spring20/wiki/Student-Topics)
+- See [[Projects from a previous year|past]]
 
 
 - [[Emanuel]]: "What is driving students out of school? Empirical Evidence in Argentina Between 2003 and 2019."
