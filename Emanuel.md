@@ -1,6 +1,6 @@
 **What is driving students out of school?**
 
-_Empirical Evidence in Argentina Between 2003 and 2019_
+_Empirical Evidence in Argentina, 2003-2019_
 
 **Abstract**
 
