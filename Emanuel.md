@@ -17,7 +17,10 @@ While the recent reduction in dropouts could be attributed to the use of differe
 
 The Ministry of Education has not been indifferent to the problem and commissioned national and international experts to advise on to promote secondary school retention (see, for example, UNDP, 2009; IIPE-UNESCO, 2005). The implementation of the recommended policies since the mid-2000s, whose impacts mature in the middle run, could explain the relative downward trajectory of average dropouts recorded during the past five years (as shown in Figure 1). At macro level, the most relevant policies consisted in the increase in the mandatory public spending on education (Law of Education Finance No. 26.075 enacted in 2005) , the mentioned extension of the mandatory education up to the secondary level since 2006, the implementation of the Program for the Administrative Reform of Provincial Educative Systems, and the creation of the National Agency for the Evaluation of Education Quality (DINIECE by its Spanish acronym) (D’Alessandre and Mattioli, 2015). Targeted programs to improve various aspects of the education supply were Center of Youth Activities (Patios Abiertos/Centro de Actividades Juveniles), Everyone Studies (Todos a Estudiar), Plan for the Completion of Primary and Secondary Studies (FinEs), and the Youth Education and Job Training Program (UNDP, 2009). As a complement, demand-side programs were also implemented, such as the National Program of Scholarships, and the Universal Child Allowance (AUH by its Spanish acronym) (Navarro and D’Elia, 2013).
 
-_**1Research hypotheses**_
+_**Background and statement of the problem**_
+
+_**Research hypotheses**_
+
 
 **2. Objectives and aims**
 
