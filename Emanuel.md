@@ -24,9 +24,8 @@ _**Background and statement of the problem**_
 
 | Dimension | Exogenous Factors | Endogenous Factors |
 | --- | --- | --- |
-| Structural – material | Household: composition, socioeconomic status, educative level of both parents and other adults living in the unit, housing conditions, parental divorce, religious beliefs, migration status.
-Average education level of the household’s neighborhood. Ethnic origin, employment status, consumption of drugs and alcohol, crime, adolescent pregnancy, nutritional status, adolescent labor, caring of family members, hospitalizations. | School infrastructure and equipment. Teaching staff. Educative material. School nutrition and health programs. Scholarships. |
-| Political | Show file differences that haven't been staged | |
+| Structural – material | Household: composition, socioeconomic status, educative level of both parents and other adults living in the unit, housing conditions, parental divorce, religious beliefs, migration status. Average education level of the household’s neighborhood. Ethnic origin, employment status, consumption of drugs and alcohol, crime, adolescent pregnancy, nutritional status, adolescent labor, caring of family members, hospitalizations. | School infrastructure and equipment. Teaching staff. Educative material. School nutrition and health programs. Scholarships. |
+| Political | Structure of public spending on education. Socio-economic policies aimed to favor children access to school. Policies aimed to improve employment and economic condition of socially vulnerable groups. Public policies and non-government strategies that promote school attendance and continuity of learning. | Structure of the educative system. Degree of decentralization of the educative system. Curricular plan. Educative agencies role of auditing and provide support to schools. Teachers’ training and work conditions. Interaction with agents that provide extra guidance. |
 | Cultural | Valuation of education. Experiences of upbringing and socialization. Consumption of cultural goods and services. Expectations and aspirations. Cultural capital of the family. Child and adolescent time use. | Teacher’s cultural capital. Pedagogic practices. Teacher’s expectations from his students. School climate. |
 
 
