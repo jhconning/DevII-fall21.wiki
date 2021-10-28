@@ -22,6 +22,17 @@ The Ministry of Education has not been indifferent to the problem and commission
 
 _**Background and statement of the problem**_
 
+| Dimension | Exogenous Factors | Endogenous Factors |
+| --- | --- | --- |
+| Structural – material | Household: composition, socioeconomic status, educative level of both parents and other adults living in the unit, housing conditions, parental divorce, religious beliefs, migration status.
+Average education level of the household’s neighborhood.
+Ethnic origin, employment status, consumption of drugs and alcohol, crime, adolescent pregnancy, nutritional status, adolescent labor, caring of family members, hospitalizations. | School infrastructure and equipment.
+Teaching staff.
+Educative material.
+School nutrition and health programs.
+Scholarships. |
+| Political | Show file differences that haven't been staged |
+
 _**Research hypotheses**_
 
 
@@ -37,6 +48,8 @@ _**Source of data**_
 
 _**Sample size and sample selection**_
 
+
+***
 
 **Footnotes**
 
