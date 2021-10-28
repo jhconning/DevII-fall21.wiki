@@ -1,6 +1,6 @@
 # DevII-Fall21 wiki
 
-- [[Student Final Projects|Student Topics]] 
+- [[Student Projects|Student Topics]] 
   
 
 ### Useful 
