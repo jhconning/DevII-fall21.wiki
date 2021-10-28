@@ -1,12 +1,12 @@
-**What is driving students out of school?**
+# What is driving students out of school?
 
 _Empirical Evidence in Argentina, 2003-2019_
 
-**Abstract**
+# Abstract
 
-**1. Introduction**
+# 1. Introduction
 
-**_Overview_**
+## Overview
 
 Although net enrollment rates and the average educational level of the young population in Argentina have increased during the 20th century up to the present, current dropout rates from secondary school are strikingly high. A consideration of other indicators of efficiency of the educative system, such as rates of in-grade retention or overage students, confirms a worrying picture about the educative performance of a large proportion of the country’s young population. The degree of the problem varies substantially across provinces, which suggests it may be associated with their different educational policies (Figure 1). However, several studies that analyze microdata have found that the socioeconomic status and cultural environment of the household are among the factors with major impact on the likelihood of school abandonment. Other lines of research also have brought to discussion that poor educative performance is catalyzed by adolescent pregnancy, early entry to the labor market, residential segregation, lack of interest in studies, different capabilities for learning across social strata, and quality differentials in educational provision by private and public institutions (Tuñón and Poy, 2020; UNICEF, 2017; Boniolo and Najmias, 2018; Steinberg, 2014; Salvia and De Grande, 2008; Sosa Escudero and Marchionni, 2001). In Argentina, this body of evidence has been recognized by successive governments that have implemented, since the mid-1990s, both macro and targeted policies to stimulate high school completion. Considering all these developments, the aim of this research is to use household survey data at national level for the last 20 years to investigate more in-depth relevant explanatory variables of the delay of the young population to complete the secondary level of education at the expected age.
 
@@ -20,7 +20,7 @@ While the recent reduction in dropouts could be attributed to the use of differe
 
 The Ministry of Education has not been indifferent to the problem and commissioned national and international experts to advise on to promote secondary school retention (see, for example, UNDP, 2009; IIPE-UNESCO, 2005). The implementation of the recommended policies since the mid-2000s, whose impacts mature in the middle run, could explain the relative downward trajectory of average dropouts recorded during the past five years (as shown in Figure 1). At macro level, the most relevant policies consisted in the increase in the mandatory public spending on education (Law of Education Finance No. 26.075 enacted in 2005)<sup>[4](#myfootnote4)</sup>, the mentioned extension of the mandatory education up to the secondary level since 2006, the implementation of the Program for the Administrative Reform of Provincial Educative Systems, and the creation of the National Agency for the Evaluation of Education Quality (DINIECE by its Spanish acronym) (D’Alessandre and Mattioli, 2015). Targeted programs to improve various aspects of the education supply were Center of Youth Activities (Patios Abiertos/Centro de Actividades Juveniles), Everyone Studies (Todos a Estudiar), Plan for the Completion of Primary and Secondary Studies (FinEs), and the Youth Education and Job Training Program (UNDP, 2009). As a complement, demand-side programs were also implemented, such as the National Program of Scholarships, and the Universal Child Allowance (AUH by its Spanish acronym) (Navarro and D’Elia, 2013).
 
-_**Background and statement of the problem**_
+## Background and statement of the problem
 
 The life course perspective considers secondary school dropout as a “turning point” of an educational trajectory (Stover et al., 2012; Binstock and Cerrutti, 2005). Dropout has been studied with different explanatory approaches that can be, generally, grouped according to they consider dropout as either the final product of a long-term accumulation of vulnerabilities, or as an abrupt and unexpected decision that does not necessarily relates to have experienced deprivations in living conditions (notably depression, anxiety, behavior problems, substance abuse, schizophrenia, and eating and personality disorders, for more see Dupéré et al., 2018). Under either approach, this research has studied the relevance of disruptive events that can trigger the decision of dropping out of secondary school, acknowledging that dropout often occurs in disadvantaged environments.
 
@@ -36,7 +36,7 @@ Source: Adapted from OEA (2000) and including concepts developed by CEPAL (2002)
 
 Among the first studies that depicted the situation of school desertion in Argentina at the beginning of 2000s, Salvia and De Grande (2008) perform logistic regression models using 2001 census data for the Greater Buenos Aires, which agglomerates the two main urban areas of the country. These authors find robust evidence on that the best predictor of dropout among young aged 15 to 19 years is not only the education level of the household head, but also the average educational level of household heads of the census tract where the household is located (the “residential educative climate”) as well as educative policies of each urban area. Dropout is defined as to not be enrolled in school while have not completed secondary school or 12 or more years of education. These authors underline that the “residential educative climate” is a strong predictor of spatial segregation both at the level of census tract and counties, resulting in that households with higher education levels are concentrated as much as isolated from the rest (social closure). The research provides substantive evidence about the probability of dropout conditional to the residential educative climate, finding that dropout occurs with 0.03 of probability in households headed by highly educated individuals and that reside in tracts with a large proportion of households whose heads attained at least the secondary level of education, whereas the probability escalates to 0.14 for similar type of households that reside in tracts where the residential educative climate is shaped by relative less school achievements. For households where the head did not complete the secondary school, the probability of children’s dropout is 0.18 or 0.45 depending on whether the residential educative climate is characterized by high or low proportion of households whose heads achieved at least the secondary level of education. Among other interesting results, Salvia and De Grande mention that the marginal effect of the residential educative climate on dropout rates is stronger in census tracts where the average educative climate is to have achieved less than secondary level of education. This finding underscores the well-known fact that it is more difficult to provide schooling to those who are socially excluded.
 
-In Argentina, as well as across Latin America where a large share of the adult population has unstable occupations and income, dropout from secondary school has been traditionally attributed to the early entry into the labor market. In fact, according to the Ministry of Labor (2018), 29.9 percent of young aged 16 to 17 years (and more likely men) was working in 2016/17, and 25 percent of that group was not enrolled in school. The central idea considers that both decisions depend on each other and are motivated by certain characteristics of the individuals and the households that they conform. For the empirical modelling, this possesses the challenge of accounting for unobserved factors in household surveys that jointly condition individuals’ choices. Marchionni and Sosa Escudero (2001) pioneered the research to address the problem using EPH microdata for the Greater Buenos Aires during the period from 1988 to 1998. The same approach was implemented by Groisman (2012) drawing on the same data source and covering all the major agglomerates of the country for the period between 2004 and 2009. In these two studies, authors estimated a bivariate probit model for the decision of the individual i of attending or not to school and being or not economically active (to work or look for a job), according to the respective utilities of these choices, <img src="https://render.githubusercontent.com/render/math?math=U_{1i}^\ast"> and <img src="https://render.githubusercontent.com/render/math?math=U_{2i}^\ast">. This joint estimation of parameters <img src="https://render.githubusercontent.com/render/math?math=\beta_1"> and <img src="https://render.githubusercontent.com/render/math?math=\beta2_"> yields more efficient estimators than separate estimations, and the marginal effects can be calculated by computing partial elasticities. The model is formulated as follows:
+In Argentina, as well as across Latin America where a large share of the adult population has unstable occupations and income, dropout from secondary school has been traditionally attributed to the early entry into the labor market. In fact, according to the Ministry of Labor (2018), 29.9 percent of young aged 16 to 17 years (and more likely men) was working in 2016/17, and 25 percent of that group was not enrolled in school. The central idea considers that both decisions depend on each other and are motivated by certain characteristics of the individuals and the households that they conform. For the empirical modelling, this possesses the challenge of accounting for unobserved factors in household surveys that jointly condition individuals' choices. Marchionni and Sosa Escudero (2001) pioneered the research to address the problem using EPH microdata for the Greater Buenos Aires during the period from 1988 to 1998. The same approach was implemented by Groisman (2012) drawing on the same data source and covering all the major agglomerates of the country for the period between 2004 and 2009. In these two studies, authors estimated a bivariate probit model for the decision of the individual i of attending or not to school and being or not economically active (to work or look for a job), according to the respective utilities of these choices, <img src="https://render.githubusercontent.com/render/math?math=U_{1i}^\ast"> and <img src="https://render.githubusercontent.com/render/math?math=U_{2i}^\ast">. This joint estimation of parameters <img src="https://render.githubusercontent.com/render/math?math=\beta_1"> and <img src="https://render.githubusercontent.com/render/math?math=\beta_2"> yields more efficient estimators than separate estimations, and the marginal effects can be calculated by computing partial elasticities. The model is formulated as follows:
 
 <img src="https://render.githubusercontent.com/render/math?math=U_{1i}^\ast=\beta_1^\prime X_{1i}+\mu_{1i}, {attends}_i=1\ if\ U_{1i}^\ast>0, 0 otherwise,">
 
@@ -66,25 +66,25 @@ In a more recent research that covers the 2007 and 2018, Tuñón and Poy (2020) 
 
 At this point, the research reviewed addresses the educational situation of urban areas, according to that Argentina is a highly urbanized country. Then, to the best of my knowledge, studies on vulnerability of rural population to school dropout are locally focused on rural communities and rely mostly on qualitative surveys.
 
-_**Research hypotheses**_
+## Research hypotheses
 
 
-**2. Objectives and aims**
+# 2. Objectives and aims
 
-**3. Research design and methods**
+# 3. Research design and methods
 
-_**The models**_
+## The models
 
-_**Population and study sample**_
+## Population and study sample
 
-_**Source of data**_
+## Source of data
 
-_**Sample size and sample selection**_
+## Sample size and sample selection
 
 
 ***
 
-**Footnotes**
+## Footnotes
 
 <a name="myfootnote1">1</a>: In contrast with the compulsory attendance laws in the United States, for example, where school attendance is required up to a certain age depending on the state, or there is a maximum age limit until which free education is offered. See https://nces.ed.gov/programs/statereform/tab5_1.asp
 
@@ -98,5 +98,5 @@ _**Sample size and sample selection**_
 
 <a name="myfootnote6">6</a>: The inclusion of wage premia might try to control for the characteristic of the diploma as a positional good, although this is not mentioned by the authors.
 
-**References**
+# References
 
