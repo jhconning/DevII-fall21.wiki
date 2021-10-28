@@ -1,0 +1,1 @@
+COntent of the new page
