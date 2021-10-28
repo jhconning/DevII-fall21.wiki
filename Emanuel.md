@@ -24,5 +24,16 @@ _**Research hypotheses**_
 
 **2. Objectives and aims**
 
+**3. Research design and methods**
+
+_**The models**_
+
+_**Population and study sample**_
+
+_**Source of data**_
+
+_**Sample size and sample selection**_
+
+
 **References**
 
