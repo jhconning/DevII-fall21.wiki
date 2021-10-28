@@ -1,9 +1,7 @@
 "What is driving students out of school? Empirical Evidence in Argentina Between 2003 and 2019
 
 
-1.	Introduction
-
-Overview
+1. Introduction
 
 Although net enrollment rates and the average educational level of the young population in Argentina have increased during the 20th century up to the present, current dropout rates from secondary school are strikingly high. A consideration of other indicators of efficiency of the educative system, such as rates of in-grade retention or overage students, confirms a worrying picture about the educative performance of a large proportion of the country’s young population. The degree of the problem varies substantially across provinces, which suggests it may be associated with their different educational policies (Figure 1). However, several studies that analyze microdata have found that the socioeconomic status and cultural environment of the household are among the factors with major impact on the likelihood of school abandonment. Other lines of research also have brought to discussion that poor educative performance is catalyzed by adolescent pregnancy, early entry to the labor market, residential segregation, lack of interest in studies, different capabilities for learning across social strata, and quality differentials in educational provision by private and public institutions (Tuñón and Poy, 2020; UNICEF, 2017; Boniolo and Najmias, 2018; Steinberg, 2014; Salvia and De Grande, 2008; Sosa Escudero and Marchionni, 2001). In Argentina, this body of evidence has been recognized by successive governments that have implemented, since the mid-1990s, both macro and targeted policies to stimulate high school completion. Considering all these developments, the aim of this research is to use household survey data at national level for the last 20 years to investigate more in-depth relevant explanatory variables of the delay of the young population to complete the secondary level of education at the expected age.
 
