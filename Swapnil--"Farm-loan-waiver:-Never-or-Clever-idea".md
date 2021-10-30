@@ -9,8 +9,7 @@ a very populist program by the politicians to win the elections. but the real qu
 is how this waiver program overall impacting the structural change in the developing
 countries and is this beneting all the farmers equally or only large farmers or is this hampering a structural transformation. This paper
 will analyze the impact on the structure change.
-The farm loan waiver program has been unique to India but a similar kind of pro-
-gram has also been observed in other developing countries. In this paper, I will try to
+The farm loan waiver program has been unique to India but a similar kind of program has also been observed in other developing countries. In this paper, I will try to
 analyze the followings
 
 1. Track the productivity and sectorial change before the first loan forgiveness program was implemented
