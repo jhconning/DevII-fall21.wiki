@@ -6,7 +6,7 @@
 - [[Pro]]
 - [[Bohan]]
 - [[Alex]]
-- [[Swapnil]]
+- [[Swapnil]]: "Farm loan waiver: Never or Clever idea"
 - [[Tae]]
 - [[Ana]]
 - [[Victor/Zhitao]]
