@@ -7,7 +7,7 @@ Farm loan waiver, waiving of the loan taken by the farmer against the farmland t
 do farming or nonfarming activities. In recent history, farm loan waiver has become
 a very populist program by the politicians to win the elections. but the real question
 is how this waiver program overall impacting the structural change in the developing
-countries and is this beneting all the farmers equally or only large farmers or is this happening the structural transformation. This paper
+countries and is this beneting all the farmers equally or only large farmers or is this hampering a structural transformation. This paper
 will analyze the impact on the structure change.
 The farm loan waiver program has been unique to India but a similar kind of pro-
 gram has also been observed in other developing countries. In this paper, I will try to
