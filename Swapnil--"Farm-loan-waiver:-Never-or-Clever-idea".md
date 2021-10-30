@@ -1,4 +1,5 @@
-Impact of Farm loan waiver on Structure change
+Impact of Farm loan waiver on Structure change of the country
+
 
 In this paper, I want to study the impact of
 farm loan waivers on the speed of structural change.
