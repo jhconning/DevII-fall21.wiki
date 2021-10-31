@@ -12,9 +12,7 @@ The original paper Hsieh and Klenow (2009) does not incorporate estimation but r
 
 By solving the model, the key equation that measures the effect of misallocation on the total factor productivity is
 
-\begin{equation}
-    TFP_s= \left [  \sum_{i=1}^{M_s} ( A_{si} \cdot \frac{\overline{TFPR_s}}{ TFPR_{si} })^{\sigma-1}  \right ] ^{\frac{1}{\sigma-1} 
-\end{equation}
+![](https://www.dropbox.com/s/8lnvnhwsmfo38op/github%202.JPG?dl=0)
 
 One thing that Vollrath (2014) points out about $TFP_s$ is that it is a monotonically increasing concave function of all the elements if $\frac{1}{\sigma-1}$ is less than 1. Therefore, if there is more dispersion in $A_{si}$, it will lower the $TFP_s$. Thus, estimating the correct $A_{si}$ is important in measuring the effect of misallocation on the total factor productivity and eventually output. 
 
