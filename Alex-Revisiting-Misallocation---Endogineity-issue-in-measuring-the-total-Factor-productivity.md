@@ -8,7 +8,7 @@ This project aims to see if using econometric and machine learning methods to es
 
 The original paper Hsieh and Klenow (2009) does not incorporate estimation but rather obtains the physical productivity using calibration from a structural model that assumes monopolistic competition with heterogeneous firms. The firms produce differentiated products that will be aggregated with a CES aggregation function to produce an industry level output. The final output is a Cobb-Douglas production function of the industry level outputs. Single firm produces according to
 
-![](C:\Users\권민수\OneDrive - City University of New York\GC fall 2021 dev 2\term paper)
+![](https://www.dropbox.com/s/vuie4nj20upvayc/github%201.JPG?dl=0)
 
 By solving the model, the key equation that measures the effect of misallocation on the total factor productivity is
 
