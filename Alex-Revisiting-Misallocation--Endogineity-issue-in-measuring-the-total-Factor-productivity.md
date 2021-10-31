@@ -1,4 +1,7 @@
 Short proposal
+https://drive.google.com/file/d/1erYdpP7N2vXoAyvsDTNJkbmH4qJ7lMdc/view?usp=sharing
+ 
+pdf version
 
 1. Object of the project
 
