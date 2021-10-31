@@ -1,0 +1,1 @@
+<img src="https://render.githubusercontent.com/render/math?math=Y_{si}=A_{si}K_{si}^{\alpha_s}L_{si}^{1-\alpha_s}">
