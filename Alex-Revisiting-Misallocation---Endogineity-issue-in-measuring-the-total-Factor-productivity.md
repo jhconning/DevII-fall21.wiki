@@ -10,6 +10,8 @@ The original paper Hsieh and Klenow (2009) does not incorporate estimation but r
 
 ![](https://www.dropbox.com/s/vuie4nj20upvayc/github%201.JPG?dl=0)
 
+<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
+
 By solving the model, the key equation that measures the effect of misallocation on the total factor productivity is
 
 ![](https://www.dropbox.com/s/8lnvnhwsmfo38op/github%202.JPG?dl=0)
