@@ -44,8 +44,10 @@ In Hsieh and Klenow (2009), this endogeneity problem might not be important sinc
 
 For example, say there is a managerial skill that is important in deciding the input level $K_{si}$ and $L_{si}$. If high management skill somehow increases the input levels consistently (maybe the firm with low level management skill underpredicts the optimal level of inputs), it would give a high firm level tfp systematically if we follow equation (3) since the scaled revenue growth is raised to the power. It seems that equation (3) is working well in capturing the managerial skill. However, it might be the case that higher managerial skill can raise capital level while decrease labor level. Then, we have no information if this measure of tfp is correctly accounting for the higher managerial skill. Therefore, this project tries to gain a consistent estimate of tfp by solving this endogeneity problem with econometric tools and machine learning. 
 
-\subsection{Method to be used for extension}
-\subsubsection{Econometric modification}
+3. Method to be used for extension
+
+3.1 Econometric modification
+
 First, this project tries to estimate the firm level productivity using the econometric method presented in \textcite{AVF2015}. AVF, for abbreviation, is a modification of two papers, Olley and Pakes (1996) and Levinshohn and Petrin (2003). 
 
 In this short proposal, OP method will be shortly introduced. Among many other assumptions, the key assumption in OP is that,
@@ -72,7 +74,8 @@ If I rearrange equation (3) and take logs,
 
 where $I_s$ is an indicator variable for industry s. It tries to capture the industry specific $\kappa_s$ term. Equation (9) is similar to equation (4) and it is seems possible to use the AVF method to estimate $A_{si}$. One thing to mention is that there are papers such as Topalova and Khandewal (2011) that estimates tfp using LP method with directly using output level in India. It is curious if there are other data source in China and US that are similar to the data in Topalova and Khandewal (2011) and if the result of misallocation is somewhat different with Hsieh and Klenow (2009) using directly output levels.
 
-\subsubsection{Machine learning modification}
+3.2 Machine learning modification
+
 Machine learning is now getting attention in approximating an unknown function to a certain degree when there is enough data. Since we have input data and the revenue data, we can approximate a prediction function for revenue given inputs. Then the residual can be thought of as the tfp. One machine learning technique that is popular for approximating the unknown function is Neural Networks. It is known by the universal approximation theorem that a continuous function can be approximated by any degree of error with a Neural Network. The advantage is that the inputs can have a highly non-linear relationship in producing the firm specific product. 
 
 One direction currently under thought is using Neural Network to approximate the production function and then predict the value without the bias term, which is like an intercept in the linear regression model. Then, the idea is that the difference between the observed tfp and the predicted tfp is the Solow residual. The advantage of this model is that we are now not assuming any functional form for the firm level production function. 
