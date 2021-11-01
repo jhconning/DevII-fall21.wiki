@@ -1,5 +1,3 @@
-# Intra household Bargaining (Replication)
-
 # 1. Motivation
 
 In economic theory, households make decisions to maximize their welfare. In the case of a couple households, they jointly make a decisions. There are papers explaning the couple household’s decision-making mechanism through variety aspects. For the two agent households, we can apply the unitary utility function so that each household member, husband, and wife, make a decision together. There are many articles that use the unitary household model to explain fertility choice. For example, Becker and Barro (1988) shows the model of fertility choice with unitary households. On the other hand, there are some papers that focus on the intra-household bargaining mechanism. Rasul (2008) introduced a fertility choice model with intra-household bargaining. Udry (1996) argues about the cooperative intra-household bargaining and its problem of Pareto efficiency.
