@@ -1,6 +1,4 @@
-# What is driving students out of school?
-
-_Empirical Evidence in Argentina, 2003-2019_
+# Is this what you want?
 
 # Abstract
 
