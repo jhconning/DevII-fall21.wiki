@@ -35,12 +35,12 @@ The third approach I could pursue is to first develop a theoretical framework to
 
 Reference
 
-Aidt, Toke S. 2003. “Economic Analysis of Corruption: A Survey.” The Economic Journal 113 (491): F632–52.
-Aidt, Toke S. 2009. “Corruption, Institutions, and Economic Development.” Oxford Review of Economic Policy 25 (2): 271–91.
-Farida, M. and Ahmadi-Esfahani, F.Z., 2007. “Modelling Corruption in a Cobb-Douglas Production Function Framework” (No. 418-2016-26464).
-Jain, A.K., 2001. Corruption: A review. Journal of economic surveys, 15(1), pp.71-121.
-Keefer, P. and Knack, S., 2007. Boondoggles, rent-seeking, and political checks and balances: public investment under unaccountable governments. The Review of Economics and Statistics, 89(3), pp.566-572.
-Nye, J.S., 1967. Corruption and political development: A cost-benefit analysis. American political science review, 61(2), pp.417-427.
-Olken, B.A., 2006. “Corruption and the Costs of Redistribution: Micro Evidence from Indonesia.” Journal of Public Economics 90 (4): 853–70.
-Olken, B.A. and Pande, R., 2012. “Corruption in Developing Countries.” Annual Review of Economics 4 (1): 479–509.
-Shleifer, A. and Vishny, R.W., 1993. “Corruption.” The Quarterly Journal of Economics 108 (3): 599–617.
+> * Aidt, Toke S. 2003. “Economic Analysis of Corruption: A Survey.” The Economic Journal 113 (491): F632–52.
+> * Aidt, Toke S. 2009. “Corruption, Institutions, and Economic Development.” Oxford Review of Economic Policy 25 (2): 271–91.
+> * Farida, M. and Ahmadi-Esfahani, F.Z., 2007. “Modelling Corruption in a Cobb-Douglas Production Function Framework” (No. 418-2016-26464).
+> * Jain, A.K., 2001. Corruption: A review. Journal of economic surveys, 15(1), pp.71-121.
+> * Keefer, P. and Knack, S., 2007. Boondoggles, rent-seeking, and political checks and balances: public investment under unaccountable governments. The Review of Economics and Statistics, 89(3), pp.566-572.
+> * Nye, J.S., 1967. Corruption and political development: A cost-benefit analysis. American political science review, 61(2), pp.417-427.
+> * Olken, B.A., 2006. “Corruption and the Costs of Redistribution: Micro Evidence from Indonesia.” Journal of Public Economics 90 (4): 853–70.
+> * Olken, B.A. and Pande, R., 2012. “Corruption in Developing Countries.” Annual Review of Economics 4 (1): 479–509.
+> * Shleifer, A. and Vishny, R.W., 1993. “Corruption.” The Quarterly Journal of Economics 108 (3): 599–617.
