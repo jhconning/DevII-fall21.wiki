@@ -7,7 +7,7 @@
 - [[Bohan]]: "Dealing with Corruption Through Microeconomic Methods: A Survey"
 - [[Alex]]: "Revisiting Misallocation Endogineity issue in measuring the total Factor productivity"
 - [[Swapnil]]: "Farm loan waiver: Never or Clever idea"
-- [[Tae]]
+- [[Tae]]: "Intra-household Bargaining (Replication)"
 - [[Ana]]: 
    - Comments by:  [[Jonathan |JC_Ana]]
 
