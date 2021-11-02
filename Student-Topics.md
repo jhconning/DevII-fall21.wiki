@@ -4,11 +4,11 @@
 
 - [[Emanuel]]: "What is driving students out of school? Empirical Evidence in Argentina Between 2003 and 2019."
 - [[Pro]]
-- [[Bohan]]
-- [[Alex]]
+- [[Bohan]]:
+- [[Alex]]: "Revisiting Misallocation Endogineity issue in measuring the total Factor productivity"
 - [[Swapnil]]: "Farm loan waiver: Never or Clever idea"
 - [[Tae]]
-- [[Ana]]
+- [[Ana]]: 
    - Comments by:  [[Jonathan |JC_Ana]]
 
 - [[Victor/Zhitao]]
