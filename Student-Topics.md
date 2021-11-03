@@ -4,7 +4,7 @@
    - Comments by:  [[Jonathan |JC_Emanuel]]
 - [[Pro]]: "Impact of political reservation on anthropometric and educational outcomes."
 - [[Bohan]]: "Dealing with Corruption Through Microeconomic Methods: A Survey"
-- [[Alex]]: "Revisiting Misallocation Endogineity issue in measuring the total Factor productivity"
+- [[Alex]]: "Revisiting Misallocation Endogeneity issue in measuring the total Factor productivity"
 - [[Swapnil]]: "Farm loan waiver: Never or Clever idea"
 - [[Tae]]: "Intra-household Bargaining (Replication)"
 - [[Ana]]: _The Economics of Corruption_ (not the finalized title)
