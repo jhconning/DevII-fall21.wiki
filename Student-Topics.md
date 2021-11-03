@@ -4,12 +4,12 @@
 
 - [[Emanuel]]: "What is driving students out of school? Empirical Evidence in Argentina Between 2003 and 2019."
    - Comments by:  [[Jonathan |JC_Emanuel]]
-- [[Pro]]
+- [[Pro]]: "Impact of political reservation on anthropometric and educational outcomes."
 - [[Bohan]]: "Dealing with Corruption Through Microeconomic Methods: A Survey"
 - [[Alex]]: "Revisiting Misallocation Endogineity issue in measuring the total Factor productivity"
 - [[Swapnil]]: "Farm loan waiver: Never or Clever idea"
 - [[Tae]]: "Intra-household Bargaining (Replication)"
-- [[Ana]]: 
+- [[Ana]]: _The Economics of Corruption_ (not the finalized title)
    - Comments by:  [[Jonathan |JC_Ana]]
 
 - [[Victor/Zhitao]]: "Economic reform and interprovincial inequalities in China (replication)"
