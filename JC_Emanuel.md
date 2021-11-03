@@ -1,1 +1,1 @@
-This is a long (20 page) and developed proposal.  I will separately email with detailed suggestions on the language of the proposal (in a word docuement) and post more directed comments on the research proposal here, soon.
+This is a long (20 page) and developed proposal.  I've sent a separate email with suggestions on the language of the proposal (in a word document). Great if you could post a abbreviated proposal when you get a chance.
