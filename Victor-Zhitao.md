@@ -1,4 +1,4 @@
-For my final project paper, I will carefully replicate the following paper:
+# For my final project paper, I will carefully replicate the following paper:
 “Tsui, Kai-yuen. "Economic reform and interprovincial inequalities in
 China."; _Journal of Development Economics_ 50.2 (1996): 353-368.”
 
@@ -31,3 +31,4 @@ sector.
 
 Above is just a proposal abstract. The outline of proposal will be uploaded soon.
 
+# Outline for review is here
