@@ -26,6 +26,7 @@ interprovincial disparities in the second half of the 1980s.
 To understand the impact of sectoral reforms on interprovincial inequality, the overall inequality
 in GDP per capita across provinces is decomposed into the contribution of the primary,
 secondary and tertiary sectors. It appears that the trend in interprovincial inequality is largely
-
 induced by reforms in the industrial sector, which accounts for a large share of the secondary
 sector.
+
+Above is just a proposal abstract. The outline of proposal will be uploaded soon.
