@@ -33,4 +33,4 @@ Above is just a proposal abstract. The outline of proposal will be uploaded soon
 
 # Outline for review is here
 
-![](https://drive.google.com/drive/folders/17AAtNuVDJ6CYzbJD9VBvnG_Qox_Mze6u)
+![outline](https://drive.google.com/drive/folders/17AAtNuVDJ6CYzbJD9VBvnG_Qox_Mze6u)
