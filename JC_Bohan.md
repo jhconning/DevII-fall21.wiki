@@ -14,5 +14,8 @@ Tirole, J., 1986. Hierarchies and bureaucracies: On the role of collusion in org
 
 Laffont, J.-J., Tirole, J., 1993. _A theory of incentives in procurement and regulation_. MIT Press, Cambridge and London.
 
+Laffont, J., Martimort, D., 2002. _The theory of incentives: the principal-agent model_ Princeton Univ Pr.
+
+
 
 
