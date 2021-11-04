@@ -1,8 +1,8 @@
-Dealing with Corruption Through Microeconomic Methods: A Survey
+**Dealing with Corruption Through Microeconomic Methods: A Survey**
 
 Bohan Huang October 18, 2021
 
-Abstract
+**Abstract**
 
 Corruption, a common economic phenomenon often found in developing countries, is one of the leading factors that hinder economic transaction and growth, thus considered to be an important topic in development economics. This survey introduces several diﬀerent approaches in analyzing and dealing with corruption, all based on microeconomic theory framework. The papers to be introduced are brieﬂy described in this abstract.
 
@@ -22,7 +22,7 @@ The next two papers study petty corruption in particular, which involves low lev
 
 Dannay(2019) considers a model involving three players including government, bureaucrat and ﬁrm. The ﬁrm has a project with potential proﬁt which is ﬁrm’s private information while its distribution is known by other players. The bureaucrat decides whether to ask for a bribe in approving the project and face the risk of being laid oﬀ when the bribery request is reported. The optimal bribe demand is ﬁrst calculated, and is decreasing with salary. Given this inferred strategy, the government determines the optimal salary that maximizes bureaucrat’s utility. Then the information design model in which bureaucrat is the receiver and government is the sender is developed. Government designs the information to be collected in the administrative form handed to bureaucrat to be ﬁlled out by ﬁrms during the application process. The results from both cases are compared. Information design enhances the expected proﬁt of a ﬁrm wile reducing the optimal wage for bureaucrat.
 
-References
+**References**
 
 Rose-Ackerman, S. (1975). The economics of corruption. _Journal of Public economics_, 4(2), 187-203.
 
