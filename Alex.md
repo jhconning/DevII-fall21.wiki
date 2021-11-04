@@ -1,7 +1,7 @@
 **Revisiting Misallocation   Endogineity issue in measuring the total Factor productivity**
 
 Short proposal
-
+PDF version
 [https://drive.google.com/file/d/1erYdpP7N2vXoAyvsDTNJkbmH4qJ7lMdc/view?usp=sharing](https://drive.google.com/file/d/1erYdpP7N2vXoAyvsDTNJkbmH4qJ7lMdc/view?usp=sharing)
 
 1. Object of the project
