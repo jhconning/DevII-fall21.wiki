@@ -2,6 +2,8 @@
 
 Short proposal
 
+[https://drive.google.com/file/d/1erYdpP7N2vXoAyvsDTNJkbmH4qJ7lMdc/view?usp=sharing](https://drive.google.com/file/d/1erYdpP7N2vXoAyvsDTNJkbmH4qJ7lMdc/view?usp=sharing)
+
 1. Object of the project
 
 This project aims to see if using econometric and machine learning methods to estimate the physical productivity in the firm level can give a better measure of misallocation. The project will be following the key paper Hsieh and Klenow (2009) in many ways but will try to change the estimation techniques for the physical productivity. 
