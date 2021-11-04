@@ -11,3 +11,4 @@ Burgess, R., Pande, R., 2005. Do Rural Banks Matter? Evidence from the Indian So
 
 Cole, S., 2009. Fixing market failures or fixing elections? Agricultural credit in India. _American Economic Journal: Applied economics_ 1, 219–50.
 
+Kranton, R.E. and Swamy, A.V., 1999. The hazards of piecemeal reform: British civil courts and the credit market in colonial India. _Journal of Development Economics_, 58(1), pp.1-24.
