@@ -7,6 +7,7 @@
    - Comments by:  [[Jonathan |JC_Bohan]]
 - [[Alex]]: "Revisiting Misallocation Endogeneity issue in measuring the total Factor productivity"
 - [[Swapnil]]: "Farm loan waiver: Never or Clever idea"
+   - Comments by:  [[Jonathan |JC_Swapnil]]
 - [[Tae]]: "Intra-household Bargaining (Replication)"
 - [[Ana]]: _The Economics of Corruption_ (not the finalized title)
    - Comments by:  [[Jonathan |JC_Ana]]
