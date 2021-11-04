@@ -24,10 +24,10 @@ Dannay(2019) considers a model involving three players including government, bur
 
 References
 
-Rose-Ackerman, S. (1975). The economics of corruption. Journal of public economics, 4(2), 187-203.
+Rose-Ackerman, S. (1975). The economics of corruption. _Journal of Public economics_, 4(2), 187-203.
 
-Basu, K., Basu, K., Cordella, T. (2016). Asymmetric punishment as an instrument of corruption control. Journal of public economic theory, 18(6), 831-856. 
+Basu, K., Basu, K., Cordella, T. (2016). Asymmetric punishment as an instrument of corruption control. _Journal of public economic theory_, 18(6), 831-856. 
 
-Lambert-Mogiliansky, A., Majumdar, M., Radner, R. (2008). Petty corruption: A game-theoretic approach. International Journal of Economic Theory, 4(2), 273-297.
+Lambert-Mogiliansky, A., Majumdar, M., Radner, R. (2008). Petty corruption: A game-theoretic approach. _International Journal of Economic Theory_, 4(2), 273-297.
 
 Dannay, G. (2019). Information Design Against Petty Corruption (Doctoral dissertation).
