@@ -28,7 +28,7 @@ One thing that Vollrath (2014) points out about the total factor productivity is
 
 Hsieh and Klenow (2009) proposes the following calibration method to obtain <img src="https://render.githubusercontent.com/render/math?math=$A_{si}$"> following the model. 
 
-<img src="https://render.githubusercontent.com/render/math?math= A_{si}= \kappa_s \frac{(P_{si}Y_{si})^{\frac{\sigma}{\sigma-1}}}{K_{si}^{\alpha_s} L_{si}^{1-\alpha_s}}">
+<img src="https://render.githubusercontent.com/render/math?math= A_{si}=    A_{si}= \kappa_s \frac{(P_{si}Y_{si})^{\frac{\sigma}{\sigma-1}}}{K_{si}^{\alpha_s} L_{si}^{1-\alpha_s}}">
 
 
 where <img src="https://render.githubusercontent.com/render/math?math=$\kappa_s=(P_sY_s)^{-\frac{1}{\sigma-1}}/Ps$">
