@@ -38,7 +38,7 @@ where <img src="https://render.githubusercontent.com/render/math?math=$\kappa_s=
 As mentioned in Vollrath (2014), the $TFP_s$ and $A_{si}$ are like Solow residuals. Thus, it might be able to estimate the model with regression. This project begins with this idea. In literature, there are attempts to get the residual productivity through econometric technique. 
 Following Ackerberg, Vabes and Frazer (2015), consider a simple Cobb-Douglas production function in logs,
 
-<img src="https://render.githubusercontent.com/render/math?math= y_{it}=\beta_0 + \beta_k k_{si} + \beta_l l_{it} + e_{it}">
+<img src="https://render.githubusercontent.com/render/math?math=y_{it}=\beta_0 + \beta_k k_{si} + \beta_l l_{it} + e_{it}">
 
 
 where $y_{it}$ is the log of output, $k_{it}$ is the log of capital input and $l_{it}$ is the log of labour input. The productivity can be thought of as the residual of equation (4). However, the problem is that,
