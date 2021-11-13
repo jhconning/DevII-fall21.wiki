@@ -24,7 +24,7 @@ By solving the model, the key equation that measures the effect of misallocation
 
 
 
-One thing that Vollrath (2014) points out about the total factor productivity is that it is a monotonically increasing concave function of all the elements if <img src="https://render.githubusercontent.com/render/math?math=\frac{1}{\sigma-1}"> is less than 1. Therefore, if there is more dispersion in <img src="https://render.githubusercontent.com/render/math?math=$A_{si}$">, it will lower the $TFP_s$. Thus, estimating the correct $A_{si}$ is important in measuring the effect of misallocation on the total factor productivity and eventually output. 
+One thing that Vollrath (2014) points out about the total factor productivity is that it is a monotonically increasing concave function of all the elements if <img src="https://render.githubusercontent.com/render/math?math=\frac{1}{\sigma-1}"> is less than 1. Therefore, if there is more dispersion in <img src="https://render.githubusercontent.com/render/math?math=$A_{si}$">, it will lower the total factor productivity. Thus, estimating the correct <img src="https://render.githubusercontent.com/render/math?math=$A_{si}$"> is important in measuring the effect of misallocation on the total factor productivity and eventually output. 
 
 Hsieh and Klenow (2009) proposes the following calibration method to obtain $A_{si}$ following the model. 
 \begin{equation}
