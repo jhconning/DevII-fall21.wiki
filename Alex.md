@@ -4,6 +4,8 @@ I have changed the equations before to be read here but it seems that the change
 
 Short proposal
 
+![](https://www.dropbox.com/s/rr63grudmo7yuac/github%201.JPG?dl=0)
+
 PDF version
 [https://drive.google.com/file/d/1erYdpP7N2vXoAyvsDTNJkbmH4qJ7lMdc/view?usp=sharing](https://drive.google.com/file/d/1erYdpP7N2vXoAyvsDTNJkbmH4qJ7lMdc/view?usp=sharing)
 
