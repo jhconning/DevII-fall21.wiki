@@ -20,7 +20,7 @@ The original paper Hsieh and Klenow (2009) does not incorporate estimation but r
 
 By solving the model, the key equation that measures the effect of misallocation on the total factor productivity is
 
-<img src="https://render.githubusercontent.com/render/math?math=" TFP_s= \left [  \sum_{i=1}^{M_s} ( A_{si} \cdot \frac{\overline{TFPR_s}}{ TFPR_{si} })^{\sigma-1}  \right ] ^{\frac{1}{\sigma-1}} ">
+<img src="https://render.githubusercontent.com/render/math?math="TFP_s= \left [  \sum_{i=1}^{M_s} ( A_{si} \cdot \frac{\overline{TFPR_s}}{ TFPR_{si} })^{\sigma-1}  \right ] ^{\frac{1}{\sigma-1}} ">
 
 
 
