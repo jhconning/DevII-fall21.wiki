@@ -28,32 +28,12 @@ By solving the model, the key equation that measures the effect of misallocation
 
 One thing that Vollrath (2014) points out about the total factor productivity is that it is a monotonically increasing concave function of all the elements if <img src="https://render.githubusercontent.com/render/math?math=\frac{1}{\sigma-1}"> is less than 1. Therefore, if there is more dispersion in <img src="https://render.githubusercontent.com/render/math?math=$A_{si}$">, it will lower the total factor productivity. Thus, estimating the correct <img src="https://render.githubusercontent.com/render/math?math=$A_{si}$"> is important in measuring the effect of misallocation on the total factor productivity and eventually output. 
 
-Hsieh and Klenow (2009) proposes the following calibration method to obtain <img src="https://render.githubusercontent.com/render/math?math=$A_{si}$"> following the model. 
+Hsieh and Klenow (2009) proposes a calibration method to obtain <img src="https://render.githubusercontent.com/render/math?math=$A_{si}$"> following the model. As mentioned in Vollrath (2014), the total factor productivity and <img src="https://render.githubusercontent.com/render/math?math=$A_{si}$"> are like Solow residuals. Thus, it might be able to estimate the model with regression. This project begins with this idea. In literature, there are attempts to get the residual productivity through econometric technique. 
+Following Ackerberg, Vabes and Frazer (2015),  when we consider a simple Cobb-Douglas production function in logs, we have a linear regression model in our hands. The productivity can be thought of as the residual of that equation. However, the problem is that, there are productivity shocks that are potentially observed or predictable by firms when they make input decisions such as managerial ability of a firm. This part of the residual causes the endogeneity problem since if there is a productivity shock that is only unobservable to the economists, this shock will affect the input decision and will make the coefficient of OLS inconsistent and biased.
 
+In Hsieh and Klenow (2009), this endogeneity problem might not be important since the Solow residual captures all the productivity shock that are not explained by input combination. This might be true for the industry level tfp but for the firm level tfp, estimating the correct productivity for each firm seems important since it affects the measurement of misallocation. Also, I am still reading but there are literature that claim residual tfp might be misleading.
 
-<img src="https://render.githubusercontent.com/render/math?math= $A_{si}= \kappa_s \frac{(P_{si}Y_{si})^{\frac{\sigma}{\sigma-1}}} {K_{si}^{\alpha_s} L_{si}^{1-\alpha_s}}$">
-
-
-
-where <img src="https://render.githubusercontent.com/render/math?math=$\kappa_s=(P_sY_s)^{-\frac{1}{\sigma-1}}/Ps$">
-
-As mentioned in Vollrath (2014), the $TFP_s$ and $A_{si}$ are like Solow residuals. Thus, it might be able to estimate the model with regression. This project begins with this idea. In literature, there are attempts to get the residual productivity through econometric technique. 
-Following Ackerberg, Vabes and Frazer (2015), consider a simple Cobb-Douglas production function in logs,
-
-<img src="https://render.githubusercontent.com/render/math?math=y_{it}=\beta_0 \+ \beta_k k_{si} \+ \beta_l l_{it} \+ e_{it}">
-
-
-where $y_{it}$ is the log of output, $k_{it}$ is the log of capital input and $l_{it}$ is the log of labour input. The productivity can be thought of as the residual of equation (4). However, the problem is that,
-
-\begin{equation}
-    e_{it}=\omega_{it}+\epsilon_{it},
-\end{equation}
-
-where $\omega_{it}$ represents productivity shocks that are potentially observed or predictable by firms when they make input decisions such as managerial ability of a firm. This part of the residual causes the endogeneity problem since if there is a productivity shock that is only unobservable to the economists, this shock will affect the input decision and will make the coefficient of OLS inconsistent and biased. Meanwhile, $\epsilon_{it}$ represents productivity shocks that are not observed. 
-
-In Hsieh and Klenow (2009), this endogeneity problem might not be important since the Solow residual captures all the productivity shock that are not explained by input combination. This might be true for the industry level tfp but for the firm level tfp, estimating the correct productivity for each firm seems important since it affects the measurement of misallocation. 
-
-For example, say there is a managerial skill that is important in deciding the input level $K_{si}$ and $L_{si}$. If high management skill somehow increases the input levels consistently (maybe the firm with low level management skill underpredicts the optimal level of inputs), it would give a high firm level tfp systematically if we follow equation (3) since the scaled revenue growth is raised to the power. It seems that equation (3) is working well in capturing the managerial skill. However, it might be the case that higher managerial skill can raise capital level while decrease labor level. Then, we have no information if this measure of tfp is correctly accounting for the higher managerial skill. Therefore, this project tries to gain a consistent estimate of tfp by solving this endogeneity problem with econometric tools and machine learning. 
+For example, say there is a managerial skill that is important in deciding the input level of capital and labor. If high management skill somehow increases the input levels consistently (maybe the firm with low level management skill underpredicts the optimal level of inputs), it would give a high firm level tfp systematically if we follow the tfp equation in Hsieh and Klenow (2009) since the scaled revenue growth is raised to the power. It seems that the equation is working well in capturing the managerial skill. However, it might be the case that higher managerial skill raise capital level while decrease labor level. Then, we have no information if this measure of tfp is correctly accounting for the higher managerial skill. Therefore, this project tries to gain a consistent estimate of tfp by solving this endogeneity problem with econometric tools and machine learning. 
 
 3. Method to be used for extension
 
