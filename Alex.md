@@ -26,12 +26,12 @@ By solving the model, the key equation that measures the effect of misallocation
 
 One thing that Vollrath (2014) points out about the total factor productivity is that it is a monotonically increasing concave function of all the elements if <img src="https://render.githubusercontent.com/render/math?math=\frac{1}{\sigma-1}"> is less than 1. Therefore, if there is more dispersion in <img src="https://render.githubusercontent.com/render/math?math=$A_{si}$">, it will lower the total factor productivity. Thus, estimating the correct <img src="https://render.githubusercontent.com/render/math?math=$A_{si}$"> is important in measuring the effect of misallocation on the total factor productivity and eventually output. 
 
-Hsieh and Klenow (2009) proposes the following calibration method to obtain $A_{si}$ following the model. 
-\begin{equation}
-    A_{si}= \kappa_s \frac{(P_{si}Y_{si})^{\frac{\sigma}{\sigma-1}}}{K_{si}^{\alpha_s} L_{si}^{1-\alpha_s}}
-\end{equation}
+Hsieh and Klenow (2009) proposes the following calibration method to obtain <img src="https://render.githubusercontent.com/render/math?math=$A_{si}$"> following the model. 
 
-where $\kappa_s=(P_sY_s)^{-\frac{1}{\sigma-1}}/Ps$
+<img src="https://render.githubusercontent.com/render/math?math= A_{si}= \kappa_s \frac{(P_{si}Y_{si})^{\frac{\sigma}{\sigma-1}}}{K_{si}^{\alpha_s} L_{si}^{1-\alpha_s}}">
+
+
+where <img src="https://render.githubusercontent.com/render/math?math=$\kappa_s=(P_sY_s)^{-\frac{1}{\sigma-1}}/Ps$">
 
 As mentioned in Vollrath (2014), the $TFP_s$ and $A_{si}$ are like Solow residuals. Thus, it might be able to estimate the model with regression. This project begins with this idea. In literature, there are attempts to get the residual productivity through econometric technique. 
 Following Ackerberg, Vabes and Frazer (2015), consider a simple Cobb-Douglas production function in logs,
