@@ -39,14 +39,14 @@ For example, say there is a managerial skill that is important in deciding the i
 
 3.1 Econometric modification
 
-First, this project tries to estimate the firm level productivity using the econometric method presented in \textcite{AVF2015}. AVF, for abbreviation, is a modification of two papers, Olley and Pakes (1996) and Levinshohn and Petrin (2003). 
+First, this project tries to estimate the firm level productivity using the econometric method presented in  Ackerberg, Vabes and Frazer (2015). AVF, for abbreviation, is a modification of two papers, Olley and Pakes (1996) and Levinshohn and Petrin (2003). 
 
 In this short proposal, OP method will be shortly introduced. Among many other assumptions, the key assumption in OP is that,
-\begin{equation}
-    i_{it}=f_t(k_{it},\omega_{it}).
-\end{equation}
 
-Equation (6) states that investment is a function of the state variables $k_{it}$ and $\omega_{it}$. Further assumption sets $f_t(k_{it},\omega_{it})$ as strictly increasing in $\omega_{it}$. From this, we can write the productivity shock as an unknown function of observable, 
+<img src="https://render.githubusercontent.com/render/math?math= i_{it}=f_t(k_{it},\omega_{it}).">
+
+
+The above equation states that investment is a function of the state variables $k_{it}$ and $\omega_{it}$. Further assumption sets $f_t(k_{it},\omega_{it})$ as strictly increasing in $\omega_{it}$. From this, we can write the productivity shock as an unknown function of observable, 
 
 \begin{equation}
     \omega_{it}=f_t^{-1}(k_{it},i_{it}).
