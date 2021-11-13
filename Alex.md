@@ -13,15 +13,18 @@ This project aims to see if using econometric and machine learning methods to es
 
 2. Original paper and what to extend
 
-The original paper Hsieh and Klenow (2009) does not incorporate estimation but rather obtains the physical productivity using calibration from a structural model that assumes monopolistic competition with heterogeneous firms. The firms produce differentiated products that will be aggregated with a CES aggregation function to produce an industry level output. The final output is a Cobb-Douglas production function of the industry level outputs. Single firm produces according to
+The original paper Hsieh and Klenow (2009) does not incorporate estimation but rather obtains the physical productivity using calibration from a structural model that assumes monopolistic competition with heterogeneous firms. The firms produce differentiated products that will be aggregated with a CES aggregation function to produce an industry level output. The final output is a Cobb-Douglas production function of the industry level outputs. Single firm produces according to a firm level Cobb-Douglas production function. 
 
-![](https://www.dropbox.com/s/vuie4nj20upvayc/github%201.JPG?dl=0)
 
-<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
+
 
 By solving the model, the key equation that measures the effect of misallocation on the total factor productivity is
+<img src="https://render.githubusercontent.com/render/math?math=" TFP_s= \left [  \sum_{i=1}^{M_s} ( A_{si} \cdot \frac{\overline{TFPR_s}}{ TFPR_{si} })^{\sigma-1}  \right ] ^{\frac{1}{\sigma-1}} ">
 
-![](https://www.dropbox.com/s/8lnvnhwsmfo38op/github%202.JPG?dl=0)
+
+\begin{equation}
+    
+\end{equation}
 
 One thing that Vollrath (2014) points out about $TFP_s$ is that it is a monotonically increasing concave function of all the elements if $\frac{1}{\sigma-1}$ is less than 1. Therefore, if there is more dispersion in $A_{si}$, it will lower the $TFP_s$. Thus, estimating the correct $A_{si}$ is important in measuring the effect of misallocation on the total factor productivity and eventually output. 
 
