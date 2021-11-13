@@ -41,35 +41,14 @@ For example, say there is a managerial skill that is important in deciding the i
 
 First, this project tries to estimate the firm level productivity using the econometric method presented in  Ackerberg, Vabes and Frazer (2015). AVF, for abbreviation, is a modification of two papers, Olley and Pakes (1996) and Levinshohn and Petrin (2003). 
 
-In this short proposal, OP method will be shortly introduced. Among many other assumptions, the key assumption in OP is that,
+In this short proposal, OP method will be shortly introduced. Among many other assumptions, the key assumption in OP is that investment is a function of the state variables. Further assumption sets the investment function as strictly increasing in the shock that is only observable to the economists. From this, we can write the productivity shock as an unknown function of observable.
+Substitute this into the production function and get the GMM estimates.
 
-<img src="https://render.githubusercontent.com/render/math?math= i_{it}=f_t(k_{it},\omega_{it}).">
-
-
-The above equation states that investment is a function of the state variables $k_{it}$ and $\omega_{it}$. Further assumption sets $f_t(k_{it},\omega_{it})$ as strictly increasing in $\omega_{it}$. From this, we can write the productivity shock as an unknown function of observable, 
-
-\begin{equation}
-    \omega_{it}=f_t^{-1}(k_{it},i_{it}).
-\end{equation}
-
-Substitute this into the production function and get the GMM estimates $\hat{\beta_l}$ and $\widehat{\Phi}_t(k_{it},i_{it})$,
-from 
-
-\begin{equation}
-    E[\epsilon_{it}|I_{it}]= E[y_{it}-\beta_l l_{it} - \Phi_t(k_{it},i_{it}) |I_{it}] =0
-\end{equation}
-
-The unknown function $\Phi_t(k_{it},i_{it})$ can be approximated with a polynomial function. This is the first stage of the estimation. We can further get consistent coefficients by doing a second stage OP estimation procedure. After getting the coefficients, the Hick's neutral tfp can be gained by the difference of the observed output and the predicted output. 
+The unknown function phi in the literature can be approximated with a polynomial function. This is the first stage of the estimation. We can further get consistent coefficients by doing a second stage OP estimation procedure. After getting the coefficients, the Hick's neutral tfp can be gained by the difference of the observed output and the predicted output. 
 
 LP is similar but uses the demand function for an intermediate input rather than the investment demand equation. One advantage of using the intermediate input demand function is that it is not a dynamic problem such as investment. Ackerberg, Vabes and Frazer (2015) points out that even with all the adjustments and assumptions in OP and LP, there might be still an issue with functional dependence. The problem is that there might be functional dependencies between the inputs and investment or intermediate demand function, making the dependent variable coefficient unable to be estimated. To solve this problem AVF uses different assumptions and model specification. The key is that now the input demand function is conditional on $l_{it}$.
 
-If I rearrange equation (3) and take logs,
-
-\begin{equation}
-    p_{si}y_{si}= \beta_0+ \gamma_s I_s + \beta_k k_{si} + \beta_l l_{it} + e_{it},
-\end{equation}
-
-where $I_s$ is an indicator variable for industry s. It tries to capture the industry specific $\kappa_s$ term. Equation (9) is similar to equation (4) and it is seems possible to use the AVF method to estimate $A_{si}$. One thing to mention is that there are papers such as Topalova and Khandewal (2011) that estimates tfp using LP method with directly using output level in India. It is curious if there are other data source in China and US that are similar to the data in Topalova and Khandewal (2011) and if the result of misallocation is somewhat different with Heish and Klenow (2009) using directly output levels.
+If I rearrange the equation of firm level tfp in Hsieh and Klenow, we can obtain a similar equation as in AVF where an indicator variable for industry s is included. It tries to capture the industry specific kappa term. It seems possible to use the AVF method to estimate $A_{si}$. One thing to mention is that there are papers such as Topalova and Khandewal (2011) that estimates tfp using LP method with directly using output level in India. It is curious if there are other data source in China and US that are similar to the data in Topalova and Khandewal (2011) and if the result of misallocation is somewhat different with Heish and Klenow (2009) using directly output levels.
 
 3.2 Machine learning modification
 
