@@ -1,6 +1,6 @@
 **Revisiting Misallocation   Endogineity issue in measuring the total Factor productivity**
 
-Since github is giving me a hard time including equations, the equation included version is in the pdf file that I attach. 
+Since github is giving me a hard time including equations, the equation included version is in the pdf file that I attached. 
 
 Short proposal
 
