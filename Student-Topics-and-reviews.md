@@ -1,20 +1,28 @@
 
 
 - [[Emanuel]]: "What is driving students out of school? Empirical Evidence in Argentina Between 2003 and 2019."
-   - Comments by:  [[Jonathan |JC_Emanuel]]
+   - Comments by:  [[Jonathan |JC_Emanuel]] and [[Zhitao |Zhitao_to_Emanuel]]
+
 - [[Pro]]: "Impact of political reservation on anthropometric and educational outcomes."
+    - Comments by: [[Jonathan |JC_Pro]] and  [[Pro |Tae_to_Pro]]
+
 - [[Bohan]]: "Dealing with Corruption Through Microeconomic Methods: A Survey"
-   - Comments by:  [[Jonathan |JC_Bohan]]   [[Ana |Ana_Bohan]]
+   - Comments by:  [[Jonathan |JC_Bohan]] and  [[Ana |Ana_to_Bohan]]
+
 - [[Alex]]: "Revisiting Misallocation Endogeneity issue in measuring the total Factor productivity"
+   - Comments by:  [[Jonathan |JC_Alex]] and [[Swapnil |Swapnil_to_Alex]]
+
 - [[Swapnil]]: "Farm loan waiver: Never or Clever idea"
-   - Comments by:  [[Jonathan |JC_Swapnil]]
+   - Comments by:  [[Jonathan |JC_Swapnil]] and [[Alex |Alex_to_Swapnil]]
+
 - [[Tae]]: "Intra-household Bargaining (Replication)"
+   - Comments by:  [[Jonathan |JC_Tae]] and  [[Pro |Pro_to_Tae]]
+
 - [[Ana]]: _The Economics of Corruption_ (not the finalized title)
-   - Comments by:  [[Jonathan |JC_Ana]]
+   - Comments by:  [[Jonathan |JC_Ana]] and  [[Ana |Bohan_to_Ana]]
 
 - [[Victor/Zhitao]]: "Economic reform and interprovincial inequalities in China (replication)"
-
-- (Weichao)
+   - Comments by:  [[Jonathan |JC_Zhitao]] and  [[Emanuel |Emanuel_to_Zhitao]]
 
 
 
