@@ -1,6 +1,6 @@
 # DevII-Fall21 wiki
 
-- [[SStudent Topics and reviews]] 
+- [[Student Topics and reviews]] 
 
   
 
