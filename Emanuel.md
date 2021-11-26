@@ -54,14 +54,14 @@ The specific aims of this research project are:
 ## The models
 The baseline specification is a device for cross-section data, where school dropout corresponds to the fact that an individual i is not enrolled in secondary school and has not completed that education level (dropouti). This outcome can be modelled assuming that the individual decides on the binary choice of dropping out or attending school depending on whether the net utility (Ui*) of the difference between these choices is positive or negative:
 
+![](https://github.com/jhconning/DevII-fall21/blob/6486fe3c2d74cd06d66534a329f7d997e1c5f0e4/eqn1.png)
 
 Then, a probit model is estimated for the probability of the individual to drop out of school considering:
-a set Xi of explanatory variables related to the individual: age, gender, attending a private or public school, overage, or in-grade retention,
-a set Hi with information relative to the household: household size, number of children under 25 years old cohabiting in the unit, per capita income, an indicator of housing conditions, and the age, gender, and education level of the household head, single- or two-parent household, single- or dual-earner household, an interaction term for female head single-parent household, and
+a set Xi of explanatory variables related to the individual: age, gender, attending a private or public school, overage, or in-grade retention, a set Hi with information relative to the household: household size, number of children under 25 years old cohabiting in the unit, per capita income, an indicator of housing conditions, and the age, gender, and education level of the household head, single- or two-parent household, single- or dual-earner household, an interaction term for female head single-parent household, and
 a set Ri that contains a categorical variable to identify the agglomerate where the household resides (this would capture differences in policies across provinces and somehow the programs to support demand and supply of education), a residential stratification index, and an interaction term between the education level of the household head and the index.
 Therefore, the model adopts the following form:
 
-XXX
+
 
 The model will include variables if they are not significantly collinear. Depending on the source of data, other variables could be included to represent student’s discouragement with traditional teaching methods and students’ motivation.
 The baseline model can be transformed to account for the influence of certain events considered to be mutually dependent on the decision of dropping out, such as an early entry in the labor market or transition to parenthood. Then, for an individual i, the influence of an event (y1i), such as the entering the labor market, on the probability to choose to dropout school (y2i) is estimated with a bivariate probit model where the outcome y1 is an endogenous regressor for the choice to drop out or attend school. This is a recursive, simultaneous-equation model with the following general form (Greene, 2018, p. 816):
