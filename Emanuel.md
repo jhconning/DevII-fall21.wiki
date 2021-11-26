@@ -61,22 +61,22 @@ a set Xi of explanatory variables related to the individual: age, gender, attend
 a set Ri that contains a categorical variable to identify the agglomerate where the household resides (this would capture differences in policies across provinces and somehow the programs to support demand and supply of education), a residential stratification index, and an interaction term between the education level of the household head and the index.
 Therefore, the model adopts the following form:
 
-https://github.com/jhconning/DevII-fall21/blob/acbd3d08cadec06b31c7cf0457e2c60092864795/eqn2.png
+![](https://github.com/jhconning/DevII-fall21/blob/acbd3d08cadec06b31c7cf0457e2c60092864795/eqn2.png)
 
 The model will include variables if they are not significantly collinear. Depending on the source of data, other variables could be included to represent student’s discouragement with traditional teaching methods and students’ motivation.
 The baseline model can be transformed to account for the influence of certain events considered to be mutually dependent on the decision of dropping out, such as an early entry in the labor market or transition to parenthood. Then, for an individual i, the influence of an event (y1i), such as the entering the labor market, on the probability to choose to dropout school (y2i) is estimated with a bivariate probit model where the outcome y1 is an endogenous regressor for the choice to drop out or attend school. This is a recursive, simultaneous-equation model with the following general form (Greene, 2018, p. 816):
 
-https://github.com/jhconning/DevII-fall21/blob/acbd3d08cadec06b31c7cf0457e2c60092864795/eqn3.png
+![](https://github.com/jhconning/DevII-fall21/blob/acbd3d08cadec06b31c7cf0457e2c60092864795/eqn3.png)
 
 where latent variables y1i* and y2i* are the net utilities of choosing to enter into the labor market and to dropout school, respectively; y1i and y2i are binary variables equal to 1 in case the individual i is in the labor force or attends school, respectively, and equal to 0 otherwise; X1i and X2i are vectors of exogenous observable characteristics of the individual i and her household (where there is no requirement that these vectors contain the same or different variables); 1and 2 are vectors of the parameters of the utility function, and 1i and 2i are random perturbations terms of unobservable factors that affect the respective net utilities. The parameter  is the effect, in this case, attributed to the choice of entering the labor market on the choice of dropping out of school. This model allows three channels by which the decisions y1i and y2i could be correlated: the influence of some common variables in X1i and X2i; the influence of y1i on y2i captured by ; the possible dependence between unobservable factors.
 
 The baseline model can be extended to be performed with panel data to assess the effect of educational policies across time, for example. In this case, provinces are the units under study. The innovation consists in including a vector Zs with time-invariant regressors across provinces and a term s to capture the random effect of educative policies in the province s:
 
-https://github.com/jhconning/DevII-fall21/blob/acbd3d08cadec06b31c7cf0457e2c60092864795/eqn4.png
+![](https://github.com/jhconning/DevII-fall21/blob/acbd3d08cadec06b31c7cf0457e2c60092864795/eqn4.png)
 
 This model can be estimated as for random effects with the following assumptions:
 
-https://github.com/jhconning/DevII-fall21/blob/acbd3d08cadec06b31c7cf0457e2c60092864795/eqn5.png
+![](https://github.com/jhconning/DevII-fall21/blob/acbd3d08cadec06b31c7cf0457e2c60092864795/eqn5.png)
 
 This model accounts for autocorrelation in the residual st and can be estimated with the approaches proposed by either Butler and Moffit or Geweke, Hajivassiliou, Keane and Vijverberg.
 
