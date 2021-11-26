@@ -4,6 +4,8 @@ _Empirical Evidence in Argentina, 2003-2019_
 
 # Abstract
 
+This project proposal aims at studying the major factors of school dropout in Argentina during the first two decades of the 21th century. The selection of the period responds to the interest of generating research outcomes that can be compared with results from previous literature that explored the study object between 1990 and 2010. The study focuses on dropout in urban areas, considering that the issue in rural areas is due to specific factors that can be better explored with case analysis. The key research idea is that dropout interplays with other decisions at both the individual and household level. For empirical modelling, this possesses the challenge of accounting for unobserved factors in household surveys that jointly condition individuals’ choices. Therefore, the project proposes to estimate a recursive, simultaneous equation model that is configured accordingly to account for different decisions that could interact with school dropout.
+
 # 1. Introduction
 
 ## Overview
@@ -116,47 +118,87 @@ Alternatively, other three data sources that could potentially be exploited are 
 # References
 
 Aguilar-Gonzalez, P. (2019). Prediction of Student Attrition Using Machine Learning. In Advances in Soft Computing (Vol. 11835, pp. 212–222). Springer International Publishing. https://doi.org/10.1007/978-3-030-33749-0_18
+
 Argentina, Ministerio de Educación de la Nación (2018). Educación común: principales cifras (valores absolutos), https://data.educacion.gob.ar/reporte-calculo.php
+
 Argentina, Ministerio de Educación de la Nación (2019). Indicadores educativos. Secretaría de Evaluación e Información Educativa, Dirección Nacional de Evaluación e Información Educativa, Dirección de Información Educativa, Red Federal de Información Educativa. Available at https://www.argentina.gob.ar/educacion/evaluacion-informacion-educativa/indicadores
+
 Baquero, R., Terigi, F., Toscano, A.G., Brisciol, B. y Sburlatti, S. (2009). Variaciones del Régimen Académico en Escuelas Medias con Población Vulnerable. Un Estudio de Casos en el Área Metropolitana de Buenos Aires. REICE. Revista Iberoamericana sobre Calidad, Eficacia y Cambio en Educación, 7(4), pp. 292-319. Available at 
 http://www.rinace.net/reice/numeros/arts/vol7num4/art15.pdf 
+
 Barajas Archila, F. (2019). Análisis del acceso y permanencia en cinco cohortes (2005 al 2009), del nivel secundario en Argentina y Colombia, para el periodo 2005 al 2014. Revista latinoamericana de educación comparada, 105–121.
+
 Bertranou, Fabio and Luis Casanova (2015). Trayectoria hacia el trabajo decente de los jóvenes en Argentina: contribuciones de las políticas públicas de educación, formación para el trabajo y protección social. Ginebra: ILO.
+
 Binstock, G. y Cerrutti, M. (2005). Carreras truncadas. El abandono escolar en el nivel medio en la Argentina. Buenos Aires: UNICEF.
+
 Boniolo, Paula and Carolina Najmias (2018). Abandono y rezago escolar en Argentina Una mirada desde las clases sociales. Tempo Social, 30(3):217-247, December. DOI: 10.11606/0103-2070.ts.2018.121349
+
 Cerruti, Paula, Elena Crivellaro, Germán Reyes and Liliana D. Sousa (2018). Hit and Run? Income Shocks and School Dropouts in Latin America. World Bank, Poverty and Equity Global Practice Working Paper No. 138. February. DOI: https://doi.org/10.1596/1813-9450-8344
+
 Cetrángolo, Oscar and Javier Curcio (2017). Financiamiento y gasto educativo en América Latina. CEPAL, Unidad de Asuntos Fiscales. Santiago de Chile. Available at https://www.cepal.org/es/publicaciones/42403-financiamiento-gasto-educativo-america-latina 
+
 D'Elia, Vanesa Valeria and Ana Inés Navarro (2013). Universal Child Allowance and School Delay of Children in Argentina. Revista De Análisis Económico, 28(2), 63-90.
+
 D’Alessandre, Vanesa and Marina Mattioli (2015). ¿Por qué los adolescentes dejan la escuela? Comentarios a los abordajes conceptuales sobre el abandono escolar en el nivel medio. SITEAL/IIEP/UNESCO. Available at http://archivo.siteal.iipe.unesco.org/sites/default/files/siteal_cuaderno_21_abandono.pdf 
+
 D’Elia, Vanesa Valeria and Ana Ines Navarro (2013). Universal Child Allowance and School Delay of Children in Argentina. Revista de Análisis Económico, Vol. 28, No 2, pp. 63-90, October.
+
 De Hoyos, Rafael, Peter A. Holland and Sara Troiano (2015). Understanding the Trends in Learning Outcomes in Argentina, 2000 to 2012. World Bank. DOI: https://doi.org/10.1596/1813-9450-7518
+
 Dirección de Nacional de Política Fiscal y de Ingresos (2017). Gasto público consolidado por finalidad y función. Available at https://www.argentina.gob.ar/sites/default/files/gasto_publico_consolidado_1980-2017.xls 
+
 Gaiada, Julio (2015). Jóvenes, educación y mercado de trabajo: un análisis del impacto del programa PROG.R.ES.AR. en Argentina a un año de su implementación. Asociación Argentina de Economía Política, Anales, noviembre. 
+
 Greene, William (2018). Econometric Analysis. 8th ed., New York: Pearson 
+
 IIEP-UNESCO Buenos Aires (2002). Estrategias sistémicas de atención a la deserción, la repitencia y la sobreedad en escuelas de contextos desfavorecidos: un balance de los años 90 en la Argentina. Available at  https://unesdoc.unesco.org/ark:/48223/pf0000132270?posInSet=1&queryId=a50cc71e-f0a0-4f78-b108-466ef09d380d 
+
 IIEP-UNESCO Buenos Aires (2005). Elaboración de Políticas y Estrategias para la prevención del Fracaso Escolar. Informe de integración de los cuadros de situaciones regionales. Buenos Aires, septiembre. Available at https://en.calameo.com/read/001703190ed9e12b6c29f 
 INDEC (2003). La nueva Encuesta Permanente de Hogares de Argentina. Ministry of Economy. Available at https://www.indec.gob.ar/ftp/cuadros/sociedad/metodologia_eph_continua.pdf  
+
 International Labour Organization [ILO] (2012). Global Employment Trends for Youth 2012. Geneva.
 Jacoby, H., & Skoufias, E. (1997). Risk, Financial Markets, and Human Capital in a Developing Country. The Review of Economic Studies, 64(3), 311-335.
+
 Jiménez, J. (2016). Efectos del programa Asignación Universal por Hijo en la deserción escolar adolescente. Cuadernos de Economía. https://doi.org/10.15446/cuad.econ.v35n69.54261 
+
 Josephson, Kimberly, Robert Francis, and Shubha Jayaram (2018). Promoting Secondary School Retention in Latin America and The Caribbean. Lessons from Mexico And Chile. Development Bank of Latin America.
+
 Justesen, Michael (2008). Living on the Edge — Risk, Protection, Behavior, And Outcomes of Argentine Youth. Washington, DC: World Bank.
+
 Leivas, Marcela (2020). Estatus socioeconómico y educación en Argentina.
+
 Marchionni, Mariana and Walter Sosa Escudero (2001). Los determinantes de la decisión de escolarización. Universidad de La Plata, Departamento de Economía, Serie de Estudios en Finanzas Públicas; No. 5. Available at http://sedici.unlp.edu.ar/handle/10915/3490
+
 Nan Dirk De Graaf, Paul M. De Graaf and Gerbert Kraaykamp (2000). Parental Cultural Capital and Educational Attainment in the Netherlands: A Refinement of the Cultural Capital Perspective. Sociology of Education, Vol. 73, No. 2, April, pp. 92-111.
+
 Näslund-Hadley, Emma, and Georgina Binstock (2010). The Miseducation of Latin American Girls: Poor Schooling Makes Pregnancy a Rational Choice. Inter-American Development Bank. Education Division (SCL/EDU). TECHNICAL NOTES. No. IDB-TN-204. December.
+
 Otero, Analia. (2011). Escuela media y abandono escolar en Argentina: aproximaciones a un debate pendiente. Educação em Revista, 27(3), 145–162. https://doi.org/10.1590/S0102-46982011000300008
+
 Plug, Erik and Wim Vijverberg (2001). Schooling, Family Background, and Adoption: Does Family Income Matter? January. Available at SSRN: https://ssrn.com/abstract=265623 
+
 Plug, Erik, and Wim Vijverberg (2005). Does Family Income Matter for Schooling Outcomes? Using Adoptees as a Natural Experiment, The Economic Journal, Volume 115, Issue 506, October. Pages 879–906, https://doi.org/10.1111/j.1468-0297.2005.01023.x
+
 Poggi, Margarita and Maria del Carmen Feijoó (2013). Educación y políticas sociales: sinergias para la inclusión. UNESCO.
+
 Román C., Marcela (2013). Factores asociados al abandono y la deserción escolar en América Latina: una mirada en conjunto. REICE. Revista Iberoamericana sobre Calidad, Eficacia y Cambio en Educación, 11(2), 33-59. Madrid, España. Available at http://www.redalyc.org/articulo.oa?id=55127024002 
+
 Salvia, Agustín and Pablo De Grande (2008). Segregación residencial socioeconómica y espacio social: deserción escolar de los jóvenes en el área metropolitana del Gran Buenos Aires? En “Jóvenes promesas. Trabajo, educación y exclusión social de jóvenes pobres en la Argentina post-crisis”. Buenos Aires (Argentina): Miño y Davila. Available at https://www.aacademica.org/agustin.salvia/103 
+
 Simone Lehrl, Maria Evangelou & Pam Sammons (2020) The home learning environment and its role in shaping children’s educational development, School Effectiveness and School Improvement, 31:1, 1-6, DOI: 10.1080/09243453.2020.1693487 
+
 Staff, J., Yetter, A.M., Cundiff, K., Ramirez, N., Vuolo, M. and Mortimer, J.T. (2020), Is Adolescent Employment Still a Risk Factor for High School Dropout? J Res Adolesc, 30: 406-422. https://doi.org/10.1111/jora.12533
+
 Steinberg, C. (2014). Abandono escolar en las escuelas secundarias urbanas de Argentina: Nuevos indicadores para el planeamiento de políticas de inclusión educativa. Archivos Analíticos de Políticas Educativas, 22(109). http://dx.doi.org/10.14507/epaa.v22.1885
+
 Stover, I. (2012). Academic Motivation Scale: adaptation and psychometric analyses for high school and college students. Psychology Research and Behavior Management, 5, 71–83. https://doi.org/10.2147/prbm.s33188 
+
 Tuñon, Ianina and Santiago Poy (2020). Los adolescentes, el rezago y el abandono escolar. En “La educación de los argentinos en clave de recursos y estructuras de oportunidades”, Observatorio de la Deuda Social Argentina, capítulo 2 y 3, pp. 44-77. Available at http://wadmin.uca.edu.ar/public/ckeditor/Observatorio%20Deuda%20Social/Documentos/2020/2020-OBSERVATORIO-INFORME%2520ESPECIAL-EDUCACION-DE-LOS-ARGENTINOS.pdf
+
 U.S. Department of Labor (2020). 2019 Findings on the Worst Forms of Child Labor, Argentina. Report of the Bureau of International Affairs. Retrieved from https://www.dol.gov/sites/dolgov/files/ILAB/child_labor_reports/tda2019/Argentina.pdf 
 UNICEF (2017). Annual Report 2017, Argentina.
+
 United Nations Development Programme (PNUD) (2009). “Abandono escolar y políticas de inclusión en la educación secundaria”. UNESCO and International Institute for Educational Planning (IIEP) Buenos Aires. Oficina para América Latina, 1ra ed., Buenos Aires, https://unesdoc.unesco.org/ark:/48223/pf0000189525
+
 United Nations Population Fund [UNFPA] (2020). Consecuencias socioeconómicas del embarazo en la adolescencia en Argentina. Informe Final. Ciudad de Buenos Aires, Enero. Available at https://www.argentina.gob.ar/sites/default/files/consecuencias_socioeconomicas_del_embarazo_en_la_adolescencia_en_argentina._informe_final.pdf 
