@@ -24,6 +24,8 @@ According to the structure of the Argentine educative system, only 41 percent of
 
 * Thirdly, the significant spatial clusters of high dropout rates (hot spots) observed across provinces and urban agglomerates could be partially attributed not only to institutional differences but also to spatial segregation among social groups with different average levels of education.
 
+## Background of the problem
+
 In general, explanations of dropout distinguish different emphasis attributed to exogenous or endogenous factors to the educative system (see Table 1). A first group focuses on socio-structural conditions that limit regular school attendance and good educational performance, identifying poverty and social vulnerability as the fundamental disadvantages. Following this line, abundant studies explore the structure, socioeconomic status and learning environment of the household of students that dropout, and individual behaviors and events of these students such as adolescent pregnancy, adolescent employment, caring for family members, or alcohol and drugs addiction. Due to all of these factors are exogenous to the supply of education, recommended policies to assist the disadvantaged youth lay on the responsibility of public policy, market, community, and family. In contrast, another body of research finds certain conditions of the education supply more relevant to explain educational failure. There exists a qualitative distinction within this group: (a) education failure is the product of resistance against the socialization values promoted by the educative system (essentially, the system offers fewer and low-quality opportunities to some ethnic groups, immigrants, poorer); or (b) education failure is a consequence of teachers’ inadequate qualifications, poor teacher-student interactions, and ineffective pedagogical practices. As a result, the study of school dropout, whether it does or not occurs within an educative trajectory that has been weakened across time, demands of longitudinal analysis where certain stressful events suspected of triggering dropout are contextualized by several factors, analyzed according to the timing of exposure, and considered interacting with other stressors.
 
 | Dimension | Exogenous Factors | Endogenous Factors |
@@ -50,12 +52,55 @@ The specific aims of this research project are:
 # 3. Research design and methods
 
 ## The models
+The baseline specification is a device for cross-section data, where school dropout corresponds to the fact that an individual i is not enrolled in secondary school and has not completed that education level (dropouti). This outcome can be modelled assuming that the individual decides on the binary choice of dropping out or attending school depending on whether the net utility (Ui*) of the difference between these choices is positive or negative:
+
+
+Then, a probit model is estimated for the probability of the individual to drop out of school considering:
+a set Xi of explanatory variables related to the individual: age, gender, attending a private or public school, overage, or in-grade retention,
+a set Hi with information relative to the household: household size, number of children under 25 years old cohabiting in the unit, per capita income, an indicator of housing conditions, and the age, gender, and education level of the household head, single- or two-parent household, single- or dual-earner household, an interaction term for female head single-parent household, and
+a set Ri that contains a categorical variable to identify the agglomerate where the household resides (this would capture differences in policies across provinces and somehow the programs to support demand and supply of education), a residential stratification index, and an interaction term between the education level of the household head and the index.
+Therefore, the model adopts the following form:
+
+XXX
+
+The model will include variables if they are not significantly collinear. Depending on the source of data, other variables could be included to represent student’s discouragement with traditional teaching methods and students’ motivation.
+The baseline model can be transformed to account for the influence of certain events considered to be mutually dependent on the decision of dropping out, such as an early entry in the labor market or transition to parenthood. Then, for an individual i, the influence of an event (y1i), such as the entering the labor market, on the probability to choose to dropout school (y2i) is estimated with a bivariate probit model where the outcome y1 is an endogenous regressor for the choice to drop out or attend school. This is a recursive, simultaneous-equation model with the following general form (Greene, 2018, p. 816):
+
+XXX
+
+where latent variables y1i* and y2i* are the net utilities of choosing to enter into the labor market and to dropout school, respectively; y1i and y2i are binary variables equal to 1 in case the individual i is in the labor force or attends school, respectively, and equal to 0 otherwise; X1i and X2i are vectors of exogenous observable characteristics of the individual i and her household (where there is no requirement that these vectors contain the same or different variables); 1and 2 are vectors of the parameters of the utility function, and 1i and 2i are random perturbations terms of unobservable factors that affect the respective net utilities. The parameter  is the effect, in this case, attributed to the choice of entering the labor market on the choice of dropping out of school. This model allows three channels by which the decisions y1i and y2i could be correlated: the influence of some common variables in X1i and X2i; the influence of y1i on y2i captured by ; the possible dependence between unobservable factors.
+
+The baseline model can be extended to be performed with panel data to assess the effect of educational policies across time, for example. In this case, provinces are the units under study. The innovation consists in including a vector Zs with time-invariant regressors across provinces and a term s to capture the random effect of educative policies in the province s:
+
+XXX
+
+This model can be estimated as for random effects with the following assumptions:
+
+XXX
+
+This model accounts for autocorrelation in the residual st and can be estimated with the approaches proposed by either Butler and Moffit or Geweke, Hajivassiliou, Keane and Vijverberg.
 
 ## Population and study sample
 
+The population under study are young adults aged between 15 to 25 years inclusive. Sampling selection is prevented by using data for both those that attend or dropout school. According to the inclusion of explanatory variables with information of the household, the study will exclude individuals that are head of household. The household head is the person who earns the greater proportion of the total income of the unit.
+
 ## Source of data
 
+This research project could draw on four major data sources. The most likely choice is the microdata of the Argentinean Household Permanent Survey (EPH, by its Spanish acronym), collected by the National Institute of Statistics and Censuses (INDEC, by its Spanish acronym). Since 2003, the EPH is a cross-section continuous survey whose microdata are released with quarterly frequency (INDEC, 2003). The survey is designed to provide data of individuals and their households during four quarters. The survey is based on a stratified two-stage cluster sampling, first by agglomerate and then by dwelling, where the primary sampling unit of the EPH is the dwelling and the second unit the household. The sample follows a rotation scheme “2-2-2,” meaning that dwellings are brought in and out of the sample during two consecutive quarters during a year and half, resulting in the following overlap pattern:
+
+* Datasets of two consecutive quarters share 50% of the sample.
+* Datasets of a given quarter and the same quarter of the following year share 50% of the sample. For example: first quarters of 2007 and 2008 share 50% of their samples.
+* Datasets of two quarters that are separated by two others share 25% of the sample. For example: the corresponding datasets of the first and fourth quarters of 2007 share 25% of their samples.
+* Datasets of two quarters that are separated by another quarter do not share any observation unit. For example: the first quarter and third quarter of 2007 contains data from different individuals and households.
+
+
 ## Sample size and sample selection
+
+The EPH refers to the population of main urban areas of Argentina, accounting for the 62 percent of the total population of the country. Although rural areas are excluded from the sample, this fact does not imply concern for this study because, according to the 2010 Census, only 9 percent of the total population lives in rural areas (INDEC, 2012). The aim is to use the EPH datasets for the period from the first quarter of 2003 to the fourth quarter of 2020. Young population aged 15 to 25 years comprises about 10,700 observations per quarter, which corresponds to a weighted frequency of about 5 million individuals. Sampling weights from the first quarter of 2003 to the third quarter of 2013 are based on the 2001 Census, and since then rely on the 2010 Census.
+
+In case that future developments will make the EPH to be used for panel data analysis, the sample will consist of individuals that appear in at least two datasets of the period under study. Since the second sampling unit of the EPH is the household, in case one or more individuals that conform that household appear in “t” but not in “t+1”, these individual(s) will not appear as a component of any other household in “t+1”. This cause of attrition impedes certain comparisons that are of interest to the present study, for example, individuals that leave the household after period “t” with the purpose of forming another household due to transition to parenthood, or because there occurs a change in custody (i.e., adolescents that start to be parented by one of the parents after they divorced, or their grandparents or other relatives that conform a separate household). Another source of attrition is the move of the household after the period “t,” which often cannot be surveyed again.
+
+Alternatively, other three data sources that could potentially be exploited are census data, administrative records of the Ministry of Education, and the ODSA Survey. The described models for cross-section data could be performed on a sample of census data from 2001 and 2010 available at IPUMS. These results would provide measures of the change in intensity of the effects between these two points in time. Data from the Ministry is at the school level, but this source only allows us to compute indexes of educational efficiency among the young at school, while there is still a noticeable group of population that is not enrolled in secondary school. In this case, the approximate proportion of youth that dropped out comes from the ratio between the population at school (from the Ministry) and the projected population that should be at school (according to census data). Finally, the ODSA Survey follows a similar design than the EPH, but the use of ODSA microdata requires special permission.
 
 
 ***
