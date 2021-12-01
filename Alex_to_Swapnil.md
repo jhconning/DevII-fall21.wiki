@@ -19,3 +19,5 @@ Tree based synthetic control: Mühlbach†, Nielsen (2021)
 Penalized SC: Abadie and L’Hour (2019)
 
 Robust Synthetic Control: Amjad, Shah, Shen (2018)
+
+I think this project will develop into a great paper. 
