@@ -9,8 +9,13 @@ Q1. Synthetic control related.
 2.	Which method are you going to use to estimate the agricultural productivity?
 
 Just for sharing, I found these synthetic control methods interesting. 
+
 Model Averaging SC: Kellogg and Mogstad et al. (2020) I leaned a lot in this paper about the limitation of some SC methods. 
+
 Elastic net synthetic control: Doudchenko and Imbes (2016)
+
 Tree based synthetic control: Mühlbach†, Nielsen (2021)
+
 Penalized SC: Abadie and L’Hour (2019)
+
 Robust Synthetic Control: Amjad, Shah, Shen (2018)
