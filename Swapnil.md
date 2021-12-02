@@ -40,6 +40,7 @@ Ample research is done on Indian farm loans and farm loan waivers but i didn’t
 ### 3.Model
 ***
 Difference-in-difference Model
+
 **(Productivity)**_it_=(**alpha**)__i_+(**Beta**)__t_+(**gamma**) **L**__it_ +(**Yeta**) **X**__it_ + (**Epsilon)**__it_
 
 Alpha=State fixed effect
