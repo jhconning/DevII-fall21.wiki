@@ -1,59 +1,53 @@
-For my final project paper, I will carefully replicate the following paper:
-“Tsui, Kai-yuen. "Economic reform and interprovincial inequalities in
-China."; _Journal of Development Economics_ 50.2 (1996): 353-368.”
 
-In this paper, the author mainly focuses on exploring two questions:
-First, he attempts to track the trends of interprovincial income disparities in the post-1978 reform
-era. In other words, have interprovincial income disparities been increasing or declining or both
-during the period? Regarding the first question, Tsui uses provincial gross domestic product
-(GDP) to represent the provincial income statistics.
+A Survey on Factors behind Interprovincial/Reginal Inequality during the Four-Decade Open and Reform in China?
 
-Second, Tsui investigates the factors behind the dynamics of interprovincial inequalities. The
-paper takes numerous factors into account, including reform measures, policy shifts, fiscal
-decentralization, the reorientation of China&#39;s regional development policy, sectoral reform
-policies and offsetting effects on regional disparities. To disentangle the various forces behind
-the dynamics of regional inequalities, Tsui decompose the overall level of inequality into
-contributions by the factors mentioned above.
+# Abstract 
+It has been 43 years since China's reform and open, and while maintaining continuous-rapid economic growth, regional economic development has been manifesting a trend of inequality. At the initial stage of Reform and Open there were already pioneer scholars who conducted research and exploration in this area. The earliest relevant literature I can find is Tsui, Kai-yuen. "Economic reform and interprovincial inequalities in China." 
 
-With empirical analysis with respect to overall interprovincial inequality in the reform era, Tsui
-summarize the following findings:
-China&#39;s interprovincial inequalities in the 1980s are closely tied to reform measures and policy
-shifts. After an initial phase of decreasing interprovincial inequalities, China seems to be heading
-towards the opposite direction. Urban industrial economic reforms, fiscal decentralization, the
-rapid development of rural industries in the coastal region, the rapid growth of the tertiary sector
-and the flow of foreign capital in the richer provinces seem to be responsible for the rise in
-interprovincial disparities in the second half of the 1980s.
-To understand the impact of sectoral reforms on interprovincial inequality, the overall inequality
-in GDP per capita across provinces is decomposed into the contribution of the primary,
-secondary and tertiary sectors. It appears that the trend in interprovincial inequality is largely
-induced by reforms in the industrial sector, which accounts for a large share of the secondary
-sector.
+In Tsui‘s paper, he attempts to track the trends of interprovincial income disparities in the post-1978 reform era, and he investigates the factors behind the dynamics of interprovincial inequalities. However, because of time constraints, his research is limited to the period 1978-1989, and this is only the first decade after China's reform and open. Another limitation of his paper is that he only reveals a verbal discussion on those multitudinous factors including reform measures, policy shifts, fiscal decentralization etc., although he presents a quantitative analysis on decompositions of GDP into primary, secondary, and tertiary sectors.
 
-Above is just a proposal abstract. The outline of proposal will be uploaded soon.
+Hence, in my survey, I identify the following 10 influential papers within the literature and attempt to find several factors with quantitative analysis on measuring their effects on interprovincial inequality. Meanwhile, I will mainly focus on the late period of the 43-year post-Reform period (after 2000). Thus, there could be a possible comparison between the initial and later period, which means an exploration of new factors emerged in recently years and why they appear and how they quantitatively influence interprovincial/reginal inequality in China. 
 
-# Outline for review is here
+# Intriduction
 
-[outline](https://drive.google.com/drive/folders/17AAtNuVDJ6CYzbJD9VBvnG_Qox_Mze6u)
+# Old Factors of Initial period
 
-# Updated Outline
-It has been 43 years since China's reform and open, and while maintaining continuous-rapid economic growth, regional economic development has manifested a trend of inequality. In Tsui‘s paper, he attempts to track the trends of interprovincial income disparities in the post-1978 reform era, and he investigates the factors behind the dynamics of interprovincial inequalities. However, because of time constraints, his research is limited to the period 1978-1989, and this is only the first decade after China's reform and open. For it has been 25 years since its publication, updated data are available and new models are proposed.
+# New Factors of later period
 
-Thus, I attempt to conduct a critical survey of this topic (interprovincial inequality of China), and mainly focus on the latest decade of this 43-year period, from 2010 to 2020.
+# Quantitative Methods
 
-My purpose is to make a comparison of interprovincial inequality between the latest decade and first decade and inspect whether the regional economic inequality become more severe or is there a trend of diminishing after these forty years of rapid economic development.
+# Salient Findings between two periods
 
-For data of Tsui's paper, it has been 25 years since its publication and the data, and unavailable on China's official website as National Bureau of Statistics of China, and it may require an exclusive right to enter some library (in-person) to access those outdated data. Thus, I will directly use results (figure or table) from Tsui's paper.
+# Conclusion
 
-For the data from 2010 to 2020, it is available on NBSC and can be download easily. However, since I conduct a survey in this topic, I would widely review a very large literatures and introduce new methods, new models or other theoretical frameworks. 
-
-I have already found several helpful papers as reference as following:
-
-Tsui, Kai‐yuen. "Forces shaping China's interprovincial inequality." Review of Income and Wealth 53.1 (2007): 60-92.
-
+# Reference
 Fan, C. Cindy, and Mingjie Sun. "Regional inequality in China, 1978-2006." Eurasian geography and Economics 49.1 (2008): 1-18.
-Lu, Ming, and Zhao Chen. "Urbanization, urban-biased policies, and urban-rural inequality in China, 1987-2001." Chinese economy 39.3 (2006): 42-63
 
-Hao, Rui, and Zheng Wei. "Measuring inter-provincial income inequality in China: a sensitivity analysis." Journal of Chinese Economic and Business Studies 7.1 (2009): 55-76
+Fleisher, Belton, Haizheng Li, and Min Qiang Zhao. "Human capital, economic growth, and regional inequality in China." Journal of development economics 92.2 (2010): 215-231
 
-Fleisher, Belton, Haizheng Li, and Min Qiang Zhao. "Human capital, economic growth, and regional inequality in China." Journal of development economics 92.2 (2010): 215-231.
+
+He, Sanwei, et al. "Administrative boundary changes and regional inequality in provincial China." Applied Spatial Analysis and Policy 11.1 (2018): 103-120.
+
+Zhuang, Delin, et al. "Revisiting income inequality in rural China: a decomposition by regression approach." Journal of the Asia Pacific Economy 24.3 (2019): 452-467.
+
+Hao, Rui, and Zheng Wei. "Fundamental causes of inland–coastal income inequality in post-reform China." The annals of regional science 45.1 (2010): 181-206.
+
+Knight, John. "Inequality in China: an overview." The World Bank Research Observer 29.1 (2014): 1-19.
+
+Hao, Rui, and Zheng Wei. "Measuring inter-provincial income inequality in China: a sensitivity analysis." Journal of Chinese Economic and Business Studies 7.1 (2009): 55-76.
+
+Wan, Guanghua, Ming Lu, and Zhao Chen. "Globalization and regional income inequality: empirical evidence from within China." Review of Income and Wealth 53.1 (2007): 35-59.
+
+Lin, Justin Y., Gewei Wang, and Yaohui Zhao. "Regional inequality and labor transfers in China." Economic development and cultural change 52.3 (2004): 587-603.
+
+Li, Chao, and John Gibson. "Rising regional inequality in China: Fact or artifact?." World Development 47 (2013): 16-29.
+
+Lu, Ming, and Zhao Chen. "Urbanization, urban-biased policies, and urban-rural inequality in China, 1987-2001." Chinese economy 39.3 (2006): 42-63.
+
+Zhang, Wenjie, and Shuming Bao. "Created unequal: China's regional pay inequality and its relationship with mega-trend urbanization." Applied Geography 61 (2015): 81-93.
+
+Xu, Yunfu, and Aiya Li. "The relationship between innovative human capital and interprovincial economic growth based on panel data model and spatial econometrics." Journal of computational and applied mathematics 365 (2020): 112381.
+
+
+
 
