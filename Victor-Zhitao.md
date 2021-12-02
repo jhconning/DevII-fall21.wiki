@@ -1,5 +1,5 @@
 
-**A Survey on Factors behind Interprovincial/Reginal Inequality during the Four-Decade Open and Reform in China**
+# A Survey on Factors behind Interprovincial/Reginal Inequality during the Four-Decade Open and Reform in China
 
 # Abstract 
 It has been 43 years since China's reform and open, and while maintaining continuous-rapid economic growth, regional economic development has been manifesting a trend of inequality. At the initial stage of Reform and Open there were already pioneer scholars who conducted research and exploration in this area. The earliest relevant literature I can find is Tsui, Kai-yuen. "Economic reform and interprovincial inequalities in China." 
