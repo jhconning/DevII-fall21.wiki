@@ -19,7 +19,7 @@
    - Comments by:  [[Jonathan |JC_Tae]] and  [[Pro |Pro_to_Tae]]
 
 - [[Ana]]: _The Economics of Corruption_ (not the finalized title)
-   - Comments by:  [[Jonathan |JC_Ana]] and  [[Ana |Bohan_to_Ana]]
+   - Comments by:  [[Jonathan |JC_Ana]] and  [[Bohan |Bohan_to_Ana]]
 
 - [[Victor/Zhitao]]: "Economic reform and interprovincial inequalities in China (replication)"
    - Comments by:  [[Jonathan |JC_Zhitao]] and  [[Emanuel |Emanuel_to_Zhitao]]
