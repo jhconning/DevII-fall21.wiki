@@ -37,11 +37,13 @@ From an empirical point of view, Kanz, M. (2016) used Regression Discontinuity A
 
 Ample research is done on Indian farm loans and farm loan waivers but i didn’t find much research which is studying the impact of the farm loan waiver on agricultural productivity and output growth except the paper by Giné, X. and Kanz, M. (2017) which study the credit market impact and real effects of “Agricultural Debt Waiver and Debt Relief Scheme” (adwdrs), enacted by the government of India in 2007-08
 
-### 3.Research Methodology
+### 3.Model
 ***
+Difference-in-difference Model
+**(Productivity)**_it_=(**alpha**)__i_+(**Beta**)__t_+(**gamma**) **L**__it_ +(**Yeta**) **X**__it_ + (**Epsilon)**__it_
 
 ### 4.Data
 ***
 
-### 5.Model
-***
+
+
