@@ -4,7 +4,7 @@
    - Comments by:  [[Jonathan |JC_Emanuel]] and [[Zhitao |Zhitao_to_Emanuel]]
 
 - [[Pro]]: "Impact of political reservation on anthropometric and educational outcomes."
-    - Comments by: [[Jonathan |JC_Pro]] and  [[Pro |Tae_to_Pro]]
+    - Comments by: [[Jonathan |JC_Pro]] and  [[Tae |Tae_to_Pro]]
 
 - [[Bohan]]: "Dealing with Corruption Through Microeconomic Methods: A Survey"
    - Comments by:  [[Jonathan |JC_Bohan]] and  [[Ana |Ana_to_Bohan]]
