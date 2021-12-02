@@ -41,7 +41,11 @@ Ample research is done on Indian farm loans and farm loan waivers but i didn’t
 ***
 Difference-in-difference Model
 **(Productivity)**_it_=(**alpha**)__i_+(**Beta**)__t_+(**gamma**) **L**__it_ +(**Yeta**) **X**__it_ + (**Epsilon)**__it_
-
+Alpha=State fixed effect
+Beta =Fixed effect
+Gamma=measures the elasticity of real outcomes with respect to program exposure.
+X=vector of time-varying controls
+L=state exposure to the loan waiver
 ### 4.Data
 ***
 
