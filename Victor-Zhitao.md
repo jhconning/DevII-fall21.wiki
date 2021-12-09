@@ -2,13 +2,13 @@
 # A Survey on Factors behind Interprovincial/Regional Inequality during the Four-Decade Open and Reform in China
 
 # Abstract 
-It has been 43 years since China's reform and open, and while maintaining continuous-rapid economic growth, regional economic development has been manifesting a trend of inequality. At the initial stage of Reform and Open there were already pioneer scholars who conducted research and exploration in this area. The earliest relevant literature I can find is _Tsui, Kai-yuen. "Economic reform and interprovincial inequalities in China." Journal of Development Economics 50.2 (1996): 353-368._
+It has been 43 years since China's reform and opening, and while maintaining continuous-rapid economic growth, regional economic development has been manifesting a trend of inequality. At the initial stage of Reform and Open, there were already pioneer scholars who conducted research and exploration in this area. The earliest relevant literature I can find is _Tsui, Kai-yuen. "Economic reform and interprovincial inequalities in China." Journal of Development Economics 50.2 (1996): 353-368._
 
-In Tsui‘s paper, he attempts to track the trends of interprovincial income disparities in the post-1978 reform era, and he investigates the factors behind the dynamics of interprovincial inequalities. However, because of time constraints, his research is limited to the period 1978-1989, and this is only the first decade after China's reform and open. Another limitation of his paper is that he only reveals a verbal discussion on those multitudinous factors including reform measures, policy shifts, fiscal decentralization etc., although he presents a quantitative analysis on decompositions of GDP into primary, secondary, and tertiary sectors.
+In Tsui‘s paper, he attempts to track the trends of interprovincial income disparities in the post-1978 reform era, and he investigates the factors behind the dynamics of interprovincial inequalities. However, because of time constraints, his research is limited to the period 1978-1989, and this is only the first decade after China's reform and opening. Another limitation of his paper is that he only reveals a verbal discussion on those multitudinous factors including reform measures, policy shifts, fiscal decentralization, etc., although he presents a quantitative analysis on decompositions of GDP into primary, secondary, and tertiary sectors.
 
-Hence, in my survey, I identify the following 10 influential papers within the literature and attempt to find several factors with quantitative analysis on measuring their effects on interprovincial inequality. Meanwhile, I will mainly focus on the late period of the 43-year post-Reform period (after 2000). Thus, there could be a possible comparison between the initial and later period, which means an exploration of new factors emerged in recently years and why they appear and how they quantitatively influence interprovincial/reginal inequality in China. 
+Hence, in my survey, I identify the following 10 influential papers within the literature and attempt to find several factors with quantitative analysis on measuring their effects on interprovincial inequality. Meanwhile, I will mainly focus on the late period of the 43-year post-Reform period (after 2000). Thus, there could be a possible comparison between the initial and later period, which means an exploration of new factors that emerged in recent years and why they appear, and how they quantitatively influence interprovincial/regional inequality in China. 
 
-# Intriduction
+# Introduction
 
 # Old Factors of Initial period
 
@@ -21,7 +21,7 @@ Hence, in my survey, I identify the following 10 influential papers within the l
 # Conclusion
 
 # Reference
-Fan, C. Cindy, and Mingjie Sun. "Regional inequality in China, 1978-2006." Eurasian geography and Economics 49.1 (2008): 1-18.
+Fan, C. Cindy, and Mingjie Sun. "Regional inequality in China, 1978-2006." Eurasian Geography and Economics 49.1 (2008): 1-18.
 
 Fleisher, Belton, Haizheng Li, and Min Qiang Zhao. "Human capital, economic growth, and regional inequality in China." Journal of development economics 92.2 (2010): 215-231
 
@@ -46,7 +46,7 @@ Lu, Ming, and Zhao Chen. "Urbanization, urban-biased policies, and urban-rural i
 
 Zhang, Wenjie, and Shuming Bao. "Created unequal: China's regional pay inequality and its relationship with mega-trend urbanization." Applied Geography 61 (2015): 81-93.
 
-Xu, Yunfu, and Aiya Li. "The relationship between innovative human capital and interprovincial economic growth based on panel data model and spatial econometrics." Journal of computational and applied mathematics 365 (2020): 112381.
+Xu, Yunfu, and Aiya Li. "The relationship between innovative human capital and interprovincial economic growth based on the panel data model and spatial econometrics." Journal of computational and applied mathematics 365 (2020): 112381.
 
 
 
